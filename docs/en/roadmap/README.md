@@ -20,6 +20,7 @@ Here you can see the most important planned features and the current development
   label-to-crowdfunding="To the campaign"
   label-funded-by-crowdfunding="funded by crowdfunding"
   :visible-done="4"
+  :visible-planned="4"
   :done-step="4"
   :planned-step="4"
   :items="[

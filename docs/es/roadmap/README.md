@@ -20,6 +20,7 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
   label-to-crowdfunding="A la campaña"
   label-funded-by-crowdfunding="financiado por crowdfunding"
   :visible-done="4"
+  :visible-planned="4"
   :done-step="4"
   :planned-step="4"
   :items="[

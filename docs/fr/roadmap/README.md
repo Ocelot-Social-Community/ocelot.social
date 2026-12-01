@@ -20,6 +20,7 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
   label-to-crowdfunding="Vers la campagne"
   label-funded-by-crowdfunding="financé par financement participatif"
   :visible-done="4"
+  :visible-planned="4"
   :done-step="4"
   :planned-step="4"
   :items="[

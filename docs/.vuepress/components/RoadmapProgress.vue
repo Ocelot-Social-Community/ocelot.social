@@ -104,9 +104,10 @@ const props = defineProps({
   // `crowdfunding` id (a campaign id from crowdfunding.js) is currently running.
   labelInCrowdfunding: { type: String, default: null },
   labelToCrowdfunding: { type: String, default: null },
-  // How many "done" items to show before collapsing the rest into the
-  // expandable "previously completed" row.
+  // How many "done" / "planned" items to show before collapsing the rest into
+  // the expandable "previously completed" / "more planned" row.
   visibleDone: { type: Number, default: 1 },
+  visiblePlanned: { type: Number, default: 1 },
   // How many more "done" / "planned" items each click on the expandable row reveals.
   doneStep: { type: Number, default: 4 },
   plannedStep: { type: Number, default: 4 },
@@ -149,8 +150,6 @@ onMounted(() => {
   })
 })
 
-const MAX_VISIBLE = 7
-
 // Extra items revealed beyond the initial count, one `doneStep`/`plannedStep`
 // batch per click on the "previously completed" / "more planned" row.
 const extraPastShown = ref(0)
@@ -167,7 +166,7 @@ const visiblePastCount = computed(() =>
 const hasHiddenPast = computed(() => visiblePastCount.value < allDone.value.length)
 
 // Basis-Anzahl Planned ohne Expansion
-const basePlannedCount = computed(() => Math.max(0, MAX_VISIBLE - props.visibleDone - Math.min(1, allInProgress.value.length)))
+const basePlannedCount = computed(() => props.visiblePlanned)
 
 const visibleFutureCount = computed(() =>
   Math.min(allPlanned.value.length, basePlannedCount.value + extraFutureShown.value),
