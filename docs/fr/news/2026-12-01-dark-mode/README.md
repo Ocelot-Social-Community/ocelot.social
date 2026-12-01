@@ -23,7 +23,8 @@ Les ocelots sont des animaux nocturnes – et avec *ocelot.social* 3.22 « Herdi
 
 Le mode sombre désigne un thème sombre qui ménage les yeux et t’aide à mieux respecter ton rythme de sommeil naturel.
 
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--fr.png -->
+![Fil d’actualité d’ocelot.social en mode sombre](/blog/release-3.22-dark-mode--de.png)
+<!-- TODO: remplacer par une capture d'écran en français : /blog/release-3.22-dark-mode--fr.png -->
 
 - Tout le réseau – pages, chat, appels vidéo et cartes – existe désormais dans un thème sombre, avec un interrupteur pour choisir entre clair et sombre.
 - Les navigateurs plus anciens reçoivent eux aussi le thème sombre.

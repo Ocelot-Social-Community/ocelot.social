@@ -23,7 +23,8 @@ Ocelots are night owls – and with *ocelot.social* 3.22 “Herding Cats”, you
 
 Dark mode is a dark theme that’s easier on the eyes and helps you stick to your natural sleep rhythm.
 
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--en.png -->
+![Newsfeed of ocelot.social in dark mode](/blog/release-3.22-dark-mode--de.png)
+<!-- TODO: replace with an English screenshot: /blog/release-3.22-dark-mode--en.png -->
 
 - The whole network – pages, chat, video calls and maps – now comes in a dark theme, with a switch to choose between light and dark.
 - Older browsers get the dark theme too.

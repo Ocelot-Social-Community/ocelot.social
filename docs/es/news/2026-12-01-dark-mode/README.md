@@ -23,7 +23,8 @@ Los ocelotes son animales nocturnos – y con *ocelot.social* 3.22 «Herding Cat
 
 El modo oscuro es un diseño oscuro que cuida tus ojos y te ayuda a mantener mejor tu ritmo de sueño natural.
 
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--es.png -->
+![Feed de ocelot.social en modo oscuro](/blog/release-3.22-dark-mode--de.png)
+<!-- TODO: reemplazar por una captura en español: /blog/release-3.22-dark-mode--es.png -->
 
 - Toda la red – páginas, chat, videollamadas y mapas – está ahora disponible con un diseño oscuro, con un interruptor para elegir entre claro y oscuro.
 - Los navegadores más antiguos también reciben el diseño oscuro.
