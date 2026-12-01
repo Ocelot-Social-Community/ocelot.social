@@ -22,11 +22,6 @@ description: "Con ocelot.social 3.22 «Herding Cats», la red recibe un modo osc
 
 Los ocelotes son animales nocturnos – y con *ocelot.social* 3.22 «Herding Cats», tu red también puede serlo: por fin hay un modo oscuro. Las videollamadas también dan un gran paso adelante, y entre bastidores el servidor vigila ahora los grupos cerrados y los bloqueos, en lugar de dejarlo en manos de los formularios. 💚
 
-## Modo oscuro
-
-Toda la red está ahora también disponible en un diseño oscuro, el llamado «modo oscuro».
-Más sobre esto en esta [entrada](/es/news/2026-12-01-dark-mode/).
-
 ## Videollamadas
 
 - La llamada ocupa mucho más espacio en la pantalla y puede pasar a pantalla completa.
@@ -53,6 +48,11 @@ Más sobre esto en esta [entrada](/es/news/2026-12-01-dark-mode/).
 ## Notificaciones
 
 Una nueva publicación, o un comentario que te menciona en una publicación que observas, aparece ahora una sola vez – en lugar de una vez por cada motivo.
+
+## Modo oscuro
+
+Toda la red está ahora también disponible en un diseño oscuro, el llamado «modo oscuro».
+Más sobre esto en esta [entrada](/es/news/2026-12-01-dark-mode/).
 
 ## Permisos y roles
 

@@ -22,11 +22,6 @@ description: "With ocelot.social 3.22 “Herding Cats”, the network gets a dar
 
 Ocelots are night owls – and with *ocelot.social* 3.22 “Herding Cats”, your network can be one too: there is finally a dark mode. Video calls take a big step forward as well, and behind the scenes the server now keeps watch over closed groups and blocks, instead of leaving that to the forms. 💚
 
-## Dark Mode
-
-The whole network now also comes in a dark theme, the so-called “dark mode”.
-More about that in this [post](/en/news/2026-12-01-dark-mode/).
-
 ## Video Calls
 
 - The call takes much more of the screen, and can go fullscreen.
@@ -53,6 +48,11 @@ More about that in this [post](/en/news/2026-12-01-dark-mode/).
 ## Notifications
 
 A new post, or a comment that mentions you on a post you observe, now shows up once – instead of once per reason.
+
+## Dark Mode
+
+The whole network now also comes in a dark theme, the so-called “dark mode”.
+More about that in this [post](/en/news/2026-12-01-dark-mode/).
 
 ## Rights and Roles
 

@@ -22,11 +22,6 @@ description: "Avec ocelot.social 3.22 « Herding Cats », le réseau reçoit un 
 
 Les ocelots sont des animaux nocturnes – et avec *ocelot.social* 3.22 « Herding Cats », ton réseau peut l’être aussi : il y a enfin un mode sombre. Les appels vidéo font eux aussi un grand pas en avant, et en coulisses, c’est désormais le serveur qui veille sur les groupes fermés et les blocages, au lieu de laisser cela aux formulaires. 💚
 
-## Mode sombre
-
-Tout le réseau existe désormais aussi dans un thème sombre, appelé « mode sombre ».
-Plus de détails dans cet [article](/fr/news/2026-12-01-dark-mode/).
-
 ## Appels vidéo
 
 - L’appel occupe beaucoup plus d’espace à l’écran et peut passer en plein écran.
@@ -53,6 +48,11 @@ Plus de détails dans cet [article](/fr/news/2026-12-01-dark-mode/).
 ## Notifications
 
 Une nouvelle publication, ou un commentaire qui te mentionne dans une publication que tu suis, n’apparaît plus qu’une fois – au lieu d’une fois par motif.
+
+## Mode sombre
+
+Tout le réseau existe désormais aussi dans un thème sombre, appelé « mode sombre ».
+Plus de détails dans cet [article](/fr/news/2026-12-01-dark-mode/).
 
 ## Droits et rôles
 
