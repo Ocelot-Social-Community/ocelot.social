@@ -32,7 +32,7 @@ Dazu gibt es einen Hinweis auf laufende Videoanrufe neben dem Beitrags-Feed und 
 - Laufende Anrufe werden neben dem Beitrags-Feed angezeigt. So siehst du auf einen Blick, wo gerade was läuft.
 - Du wählst selbst, in welcher Videoqualität ein Anruf sendet und empfängt.
 - Kommt dein Computer nicht mehr hinterher, treten die Kameras zurück, um den Ton nicht zu beeinträchtigen. Du kannst es rückgängig machen.
-- Der Ton einer Bildschirmfreigabe kann jetzt auch der Ton mit übermittelt werden.
+- Der Ton einer Bildschirmfreigabe kann jetzt mit übermittelt werden.
 - Beim Ausfall der Tonübertragung eines Teilnehmers versucht das System automatisch den Ton wiederherzustellen.
 
 ## Chat

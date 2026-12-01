@@ -14,40 +14,43 @@ tag:
   - Confidentialité
 cover: /blog/ocelot-social-release-v3-22.png
 coverAlt: "Ocelot.social version 3.22 Herding Cats"
-title: "Ocelot.social 3.22 « Herding Cats » – Mode sombre, et les appels vidéo prennent de l’envergure 🌙"
-description: "Avec ocelot.social 3.22 « Herding Cats », le réseau reçoit un mode sombre, les appels vidéo reçoivent une liste des participants, leur propre chat et une place à côté du fil – et les groupes fermés et les blocages sont désormais appliqués côté serveur."
+title: "Ocelot.social 3.22 « Herding Cats » – Les appels vidéo prennent de l’envergure, et le mode sombre est là 🌙"
+description: "Avec ocelot.social 3.22 « Herding Cats », les appels vidéo reçoivent une liste des participants avec modération, un salon de discussion qui leur est propre, et un avis sur les appels vidéo en cours à côté du fil des publications, et bien plus encore …"
 ---
 
 <!-- markdownlint-disable no-inline-html first-line-heading -->
 
-Les ocelots sont des animaux nocturnes – et avec *ocelot.social* 3.22 « Herding Cats », ton réseau peut l’être aussi : il y a enfin un mode sombre. Les appels vidéo font eux aussi un grand pas en avant, et en coulisses, c’est désormais le serveur qui veille sur les groupes fermés et les blocages, au lieu de laisser cela aux formulaires. 💚
+Avec *ocelot.social* 3.22 « Herding Cats », les appels vidéo font un grand pas en avant.
+Ils reçoivent une liste des participants avec modération et un salon de discussion qui leur est propre, indépendant du chat de groupe.
+En plus, il y a un avis sur les appels vidéo en cours à côté du fil des publications, et bien plus encore. 💚
 
 ## Appels vidéo
 
 - L’appel occupe beaucoup plus d’espace à l’écran et peut passer en plein écran.
 - Une liste des participants, avec un filtre, montre qui est dans l’appel – et c’est là que l’appel est modéré.
 - Chaque appel a son propre chat, partagé uniquement par les personnes présentes dans l’appel, et téléchargeable ensuite.
-- Les appels en cours s’affichent dans un dock à côté du fil, pour voir d’un coup d’œil où l’on discute.
+- Les appels en cours s’affichent à côté du fil des publications, pour voir d’un coup d’œil ce qui se passe.
 - Tu choisis la qualité vidéo qu’un appel envoie et reçoit.
-- Quand ton ordinateur n’arrive plus à suivre, les caméras s’effacent et te le disent – et tu peux annuler cela.
-- Le son d’un partage d’écran est désormais audible, une personne qui parle et n’atteignait plus une personne qui écoute est reconnectée, et le micro continue d’émettre pendant les pauses de parole, ce qui rend le son plus fiable (réglable par réseau et par appel).
+- Quand ton ordinateur n’arrive plus à suivre, les caméras s’effacent pour ne pas nuire au son. Tu peux annuler cela.
+- Le son d’un partage d’écran peut désormais aussi être transmis.
+- En cas d’échec de la transmission audio d’une personne participante, le système tente automatiquement de la rétablir.
 
 ## Chat
 
 - Chaque chat conserve le message que tu as commencé sans l’envoyer.
+- Cela vaut aussi pour les images que tu t’apprêtes à envoyer.
 - Un bouton t’amène au plus ancien message non lu.
-- Un message dans le chat de groupe parvient désormais en direct à chaque membre – même à deux membres qui se bloquent ou se masquent mutuellement.
+- Un message dans le chat de groupe parvient désormais en direct à chaque membre.
 
 ## Écriture
 
-- Ctrl+K (Cmd+K sur Mac) ouvre la saisie de lien – au niveau du texte sélectionné ou, si rien n’est sélectionné, à la position du curseur.
-- La barre de menu de l’éditeur reste visible pendant que tu écris de longs textes.
+- Le raccourci clavier `Ctrl+K` (`Cmd+K` sur Mac) ouvre la saisie de lien – au niveau du texte sélectionné ou, si rien n’est sélectionné, à la position du curseur.
+- La barre d’outils de l’éditeur reste visible pendant que tu écris de longs textes.
 - Les mentions et hashtags inachevés sont signalés.
-- La légende des raccourcis clavier affiche les touches de ton système.
 
 ## Notifications
 
-Une nouvelle publication, ou un commentaire qui te mentionne dans une publication que tu suis, n’apparaît plus qu’une fois – au lieu d’une fois par motif.
+Pour une nouvelle publication ou un commentaire, tu ne reçois désormais plus qu’une seule notification – au lieu d’une par motif.
 
 ## Mode sombre
 
@@ -58,20 +61,20 @@ Plus de détails dans cet [article](/fr/news/2026-12-01-dark-mode/).
 
 - Un rôle disposant de `role.manage` peut désormais façonner librement tous les rôles sauf celui de propriétaire.
 - Les rôles fixes du réseau s’affichent traduits.
-- La page des rôles peut abandonner les modifications non enregistrées.
-- L’enregistrement des droits d’un groupe avertit avant d’accorder – ou d’abandonner – le droit de modifier les rôles.
+- Si tu quittes la page des rôles avec des modifications non enregistrées, tu reçois un avertissement.
+- Lors de la gestion des droits d’un groupe, le système t’avertit si cela te ferait perdre ton propre droit de gestion, ou si tu l’accordes à quelqu’un d’autre.
 
 ## Confidentialité : groupes fermés et blocages
 
-- Le contenu d’un groupe fermé ou caché pouvait être atteint en contournant le groupe de plusieurs façons. Ces dix chemins sont désormais fermés, et qui quitte un tel groupe ne lit plus ses commentaires et n’en est plus notifié.
-- Un blocage met désormais fin aux commentaires et au chat direct côté serveur, et pas seulement dans le formulaire.
+- Une faille de sécurité qui permettait d’accéder par des détours au contenu d’un groupe fermé ou caché a été corrigée.
+- Bloquer une personne met désormais aussi fin aux commentaires et au chat direct côté serveur, et pas seulement dans le navigateur.
 - Les mises à jour en direct revérifient tes droits au bout de 30 secondes, et immédiatement lorsqu’ils changent – un droit que tu as perdu ne continue donc plus à livrer des mises à jour en direct.
 
 ## Corrections
 
 - Un groupe peut de nouveau être enregistré sur un réseau sans catégories.
 - Les avatars gardent leurs initiales lisibles pendant le chargement de leur image.
-- Les info-bulles affichent leur contenu sous forme de texte.
+- Les info-bulles affichent leur contenu sous forme de texte plutôt que de code HTML (cela ferme une faille de sécurité).
 - De petites corrections sur les espacements des formulaires, les intitulés des champs et ce qui reste collé sous l’en-tête.
 
 ## Sous le capot

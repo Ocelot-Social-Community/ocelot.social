@@ -14,40 +14,43 @@ tag:
   - Privacy
 cover: /blog/ocelot-social-release-v3-22.png
 coverAlt: "Ocelot.social Version 3.22 Herding Cats"
-title: "Ocelot.social 3.22 “Herding Cats” – Dark Mode, and Video Calls Grow Up 🌙"
-description: "With ocelot.social 3.22 “Herding Cats”, the network gets a dark mode, video calls get a participant list, their own chat and a place beside the feed – and closed groups and blocks are now enforced on the server."
+title: "Ocelot.social 3.22 “Herding Cats” – Video Calls Grow Up, and Dark Mode Is Here 🌙"
+description: "With ocelot.social 3.22 “Herding Cats”, video calls get a participant list with moderation, a chat room of their own, and a notice about running video calls beside the post feed, and much more …"
 ---
 
 <!-- markdownlint-disable no-inline-html first-line-heading -->
 
-Ocelots are night owls – and with *ocelot.social* 3.22 “Herding Cats”, your network can be one too: there is finally a dark mode. Video calls take a big step forward as well, and behind the scenes the server now keeps watch over closed groups and blocks, instead of leaving that to the forms. 💚
+With *ocelot.social* 3.22 “Herding Cats”, video calls take a big step forward.
+They get a participant list with moderation and a chat room of their own, independent of the group chat.
+On top of that there’s a notice about running video calls beside the post feed, and much more. 💚
 
 ## Video Calls
 
 - The call takes much more of the screen, and can go fullscreen.
 - A participant list, with a filter, shows who is in the call – and is where moderators moderate it.
 - Each call has its own chat, shared only by the people in the call, which can be downloaded afterwards.
-- Running calls are shown in a dock beside the feed, so you can see at a glance where people are talking.
+- Running calls are shown beside the post feed, so you can see at a glance what’s going on.
 - You choose the video quality a call sends and receives.
-- When your computer can’t keep up, the cameras step back and tell you so – and you can undo that.
-- The sound of a shared screen now plays, a speaker who stopped reaching one listener is reconnected, and the microphone now keeps sending during pauses in speech, which makes the sound more reliable (switchable per network and per call).
+- When your computer can’t keep up, the cameras step back so the sound doesn’t suffer. You can undo that.
+- The sound of a shared screen can now be transmitted along with it.
+- If a participant’s audio transmission fails, the system automatically tries to restore it.
 
 ## Chat
 
 - Every chat keeps the message you started but haven’t sent yet.
+- The same applies to images you are about to send.
 - A button takes you to the oldest unread message.
-- A group chat message now reaches every member live – even two members who block or mute each other.
+- A group chat message now reaches every member live.
 
 ## Writing
 
-- Ctrl+K (Cmd+K on a Mac) opens the link input – at the selected text, or at the cursor if nothing is selected.
-- The editor’s menu bar stays in view while you write long texts.
+- The keyboard shortcut `Ctrl+K` (`Cmd+K` on a Mac) opens the link input – at the selected text, or at the cursor if nothing is selected.
+- The editor’s toolbar stays in view while you write long texts.
 - Unfinished mentions and hashtags are marked.
-- The keyboard shortcut legend shows the keys of your system.
 
 ## Notifications
 
-A new post, or a comment that mentions you on a post you observe, now shows up once – instead of once per reason.
+For a new post or comment, you’re now notified only once – instead of once per reason.
 
 ## Dark Mode
 
@@ -58,20 +61,20 @@ More about that in this [post](/en/news/2026-12-01-dark-mode/).
 
 - A role holding `role.manage` can now shape every role except the owner freely.
 - The network’s fixed roles are shown translated.
-- The roles page can discard unsaved changes.
-- Saving a group’s rights warns before it hands out – or gives up – the right to edit the roles.
+- If you leave the roles page with unsaved changes, you get a warning.
+- When managing a group’s rights, the system warns you if doing so would cost you your management right, or if you hand that right to someone else.
 
 ## Privacy: Closed Groups and Blocks
 
-- The content of a closed or hidden group could be reached around the group in a number of ways. These ten ways are closed now, and whoever leaves such a group no longer reads or is notified about its comments.
-- A block now ends commenting and direct chat on the server, not only in the form.
+- A security vulnerability that made it possible to reach the content of a closed or hidden group by indirect means has been closed.
+- Blocking a user now also ends commenting and direct chat on the server, not only in the browser.
 - Live updates check your rights again after 30 seconds, and immediately when they change – so a right you lost no longer keeps delivering live updates.
 
 ## Fixes
 
 - A group can be saved again on a network without categories.
-- Avatars keep their initials legible while their image loads.
-- Tooltips show their content as text.
+- Avatars keep their initials legible while their image is still loading.
+- Tooltips show their content as text instead of as HTML code (this closes a security vulnerability).
 - Smaller fixes to form spacing, field labels and what sticks below the header.
 
 ## Under the Hood
