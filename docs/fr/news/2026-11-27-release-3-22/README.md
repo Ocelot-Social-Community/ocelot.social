@@ -13,23 +13,14 @@ tag:
   - Chat
   - Confidentialité
 cover: /blog/ocelot-social-release-v3-22.png
-coverAlt: "Ocelot.social version 3.22 Night Watch"
-title: "Ocelot.social 3.22 « Night Watch » – Mode sombre, et les appels vidéo prennent de l’envergure 🌙"
-description: "Avec ocelot.social 3.22 « Night Watch », le réseau reçoit un mode sombre, les appels vidéo reçoivent une liste des participants, leur propre chat et une place à côté du fil – et les groupes fermés et les blocages sont désormais appliqués côté serveur."
+coverAlt: "Ocelot.social version 3.22 Herding Cats"
+title: "Ocelot.social 3.22 « Herding Cats » – Mode sombre, et les appels vidéo prennent de l’envergure 🌙"
+description: "Avec ocelot.social 3.22 « Herding Cats », le réseau reçoit un mode sombre, les appels vidéo reçoivent une liste des participants, leur propre chat et une place à côté du fil – et les groupes fermés et les blocages sont désormais appliqués côté serveur."
 ---
 
 <!-- markdownlint-disable no-inline-html first-line-heading -->
 
-Les ocelots sont des animaux nocturnes – et avec *ocelot.social* 3.22 « Night Watch », ton réseau peut l’être aussi : il y a enfin un mode sombre. Les appels vidéo font eux aussi un grand pas en avant, et en coulisses, c’est désormais le serveur qui veille sur les groupes fermés et les blocages, au lieu de laisser cela aux formulaires. 💚
-
-## En vedette : le mode sombre
-
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--fr.png -->
-
-- Tout le réseau – pages, chat, appels vidéo et cartes – existe désormais dans un thème sombre, avec un interrupteur pour choisir entre clair et sombre.
-- Les navigateurs plus anciens reçoivent eux aussi le thème sombre.
-- Les surfaces et rubans colorés sont assombris juste assez pour rester faciles à lire.
-- Chaque réseau décide lui-même s’il propose le mode sombre : un réseau avec sa propre image de marque reste clair jusqu’à ce qu’il active le mode sombre.
+Les ocelots sont des animaux nocturnes – et avec *ocelot.social* 3.22 « Herding Cats », ton réseau peut l’être aussi : il y a enfin un mode sombre. Les appels vidéo font eux aussi un grand pas en avant, et en coulisses, c’est désormais le serveur qui veille sur les groupes fermés et les blocages, au lieu de laisser cela aux formulaires. 💚
 
 ## Appels vidéo
 
@@ -57,6 +48,11 @@ Les ocelots sont des animaux nocturnes – et avec *ocelot.social* 3.22 « Night
 ## Notifications
 
 Une nouvelle publication, ou un commentaire qui te mentionne dans une publication que tu suis, n’apparaît plus qu’une fois – au lieu d’une fois par motif.
+
+## Mode sombre
+
+Tout le réseau existe désormais aussi dans un thème sombre, appelé « mode sombre ».
+Plus de détails dans cet [article](/fr/news/2026-12-01-dark-mode/).
 
 ## Droits et rôles
 

@@ -13,23 +13,14 @@ tag:
   - Chat
   - Privacy
 cover: /blog/ocelot-social-release-v3-22.png
-coverAlt: "Ocelot.social Version 3.22 Night Watch"
-title: "Ocelot.social 3.22 “Night Watch” – Dark Mode, and Video Calls Grow Up 🌙"
-description: "With ocelot.social 3.22 “Night Watch”, the network gets a dark mode, video calls get a participant list, their own chat and a place beside the feed – and closed groups and blocks are now enforced on the server."
+coverAlt: "Ocelot.social Version 3.22 Herding Cats"
+title: "Ocelot.social 3.22 “Herding Cats” – Dark Mode, and Video Calls Grow Up 🌙"
+description: "With ocelot.social 3.22 “Herding Cats”, the network gets a dark mode, video calls get a participant list, their own chat and a place beside the feed – and closed groups and blocks are now enforced on the server."
 ---
 
 <!-- markdownlint-disable no-inline-html first-line-heading -->
 
-Ocelots are night owls – and with *ocelot.social* 3.22 “Night Watch”, your network can be one too: there is finally a dark mode. Video calls take a big step forward as well, and behind the scenes the server now keeps watch over closed groups and blocks, instead of leaving that to the forms. 💚
-
-## Highlight: Dark Mode
-
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--en.png -->
-
-- The whole network – pages, chat, video calls and maps – now comes in a dark theme, with a switch to choose between light and dark.
-- Older browsers get the dark theme too.
-- Colored surfaces and ribbons are darkened just enough to stay easy to read.
-- Every network decides for itself whether it offers the dark mode: a network with its own branding stays light until it switches the dark mode on.
+Ocelots are night owls – and with *ocelot.social* 3.22 “Herding Cats”, your network can be one too: there is finally a dark mode. Video calls take a big step forward as well, and behind the scenes the server now keeps watch over closed groups and blocks, instead of leaving that to the forms. 💚
 
 ## Video Calls
 
@@ -57,6 +48,11 @@ Ocelots are night owls – and with *ocelot.social* 3.22 “Night Watch”, your
 ## Notifications
 
 A new post, or a comment that mentions you on a post you observe, now shows up once – instead of once per reason.
+
+## Dark Mode
+
+The whole network now also comes in a dark theme, the so-called “dark mode”.
+More about that in this [post](/en/news/2026-12-01-dark-mode/).
 
 ## Rights and Roles
 
