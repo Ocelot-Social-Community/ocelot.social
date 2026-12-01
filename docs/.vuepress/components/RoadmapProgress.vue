@@ -130,7 +130,7 @@ const crowdfundingLink = (item) => {
   if (!campaign) return null
   if (item.status === "done") {
     const local = campaign.locales[locale] || campaign.locales.en
-    return local?.thanksPath || local?.path || null
+    return local?.path ?? null
   }
   if (campaignStatus(campaign, today.value) !== "running") return null
   const local = campaign.locales[locale] || campaign.locales.en
