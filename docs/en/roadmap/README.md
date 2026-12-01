@@ -16,12 +16,14 @@ Here you can see the most important planned features and the current development
   label-planned="Planned"
   label-previously-completed="Previously completed …"
   label-more-planned="… and more planned"
+  label-in-crowdfunding="in the crowdfunding campaign"
+  label-to-crowdfunding="To the campaign"
   :items="[
     { id: 0, title: 'Improved Notifications', description: 'More notification types and enhanced notification features for a better user experience.', status: 'done', issues: [] },
     { id: 1, title: 'Pinned Posts in Groups', description: 'Important posts can be pinned to the top of groups so they stay visible.', status: 'done', issues: [6233] },
     { id: 2, title: 'Group Chat', description: 'Chat rooms for groups so members can communicate with each other in real time.', status: 'done', issues: [] },
     { id: 9, title: 'Professionalize Video Calls', description: 'More moderation tools and convenience features for video calls, such as raising a hand, reactions, a waiting room, and locking a call.', status: 'in-progress', issues: [10840] },
-    { id: 7, title: 'Post Visibility & Drafts', description: 'Save posts as drafts and control the visibility of individual posts.', status: 'planned', issues: [2198, 4965] },
+    { id: 7, title: 'Post Visibility & Drafts', description: 'Save posts as drafts and control the visibility of individual posts.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
     { id: 3, title: 'Improve Events', description: 'Enhanced event features such as attendee lists, calendar integration, and reminders.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Single sign-on integration for organizations with existing user management.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Push Notifications', description: 'Instant notifications on your device for new posts, comments, or messages.', status: 'planned', issues: [4327] },

@@ -16,12 +16,14 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
   label-planned="Planifié"
   label-previously-completed="Déjà réalisé …"
   label-more-planned="… et d'autres prévus"
+  label-in-crowdfunding="dans le financement participatif"
+  label-to-crowdfunding="Vers la campagne"
   :items="[
     { id: 0, title: 'Notifications améliorées', description: 'Plus de types de notifications et des fonctionnalités améliorées pour une meilleure expérience utilisateur.', status: 'done', issues: [] },
     { id: 1, title: 'Publications épinglées dans les groupes', description: 'Les publications importantes peuvent être épinglées en haut des groupes pour rester visibles.', status: 'done', issues: [6233] },
     { id: 2, title: 'Chat de groupe', description: 'Salons de discussion pour les groupes afin que les membres puissent communiquer en temps réel.', status: 'done', issues: [] },
     { id: 9, title: 'Professionnaliser les appels vidéo', description: 'Plus d\u0027outils de modération et de fonctionnalités de confort pour les appels vidéo, comme lever la main, les réactions, une salle d\u0027attente et le verrouillage d\u0027un appel.', status: 'in-progress', issues: [10840] },
-    { id: 7, title: 'Visibilité des publications et brouillons', description: 'Enregistrer des publications comme brouillons et contrôler la visibilité des publications individuelles.', status: 'planned', issues: [2198, 4965] },
+    { id: 7, title: 'Visibilité des publications et brouillons', description: 'Enregistrer des publications comme brouillons et contrôler la visibilité des publications individuelles.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
     { id: 3, title: 'Améliorer les événements', description: 'Fonctionnalités avancées pour les événements : listes de participants, intégration de calendrier et rappels.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Intégration de l\u0027authentification unique pour les organisations disposant d\u0027une gestion des utilisateurs existante.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Notifications push', description: 'Notifications instantanées sur l\u0027appareil pour les nouvelles publications, commentaires ou messages.', status: 'planned', issues: [4327] },

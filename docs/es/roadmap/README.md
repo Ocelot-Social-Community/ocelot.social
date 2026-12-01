@@ -16,12 +16,14 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
   label-planned="Planificado"
   label-previously-completed="Ya completado …"
   label-more-planned="… y más planificado"
+  label-in-crowdfunding="en el crowdfunding"
+  label-to-crowdfunding="A la campaña"
   :items="[
     { id: 0, title: 'Notificaciones mejoradas', description: 'Más tipos de notificaciones y funciones mejoradas para una mejor experiencia de usuario.', status: 'done', issues: [] },
     { id: 1, title: 'Publicaciones fijadas en grupos', description: 'Las publicaciones importantes se pueden fijar en la parte superior de los grupos para que permanezcan visibles.', status: 'done', issues: [6233] },
     { id: 2, title: 'Chat de grupo', description: 'Salas de chat para grupos para que los miembros puedan comunicarse en tiempo real.', status: 'done', issues: [] },
     { id: 9, title: 'Profesionalizar las videollamadas', description: 'Más herramientas de moderación y funciones de comodidad para las videollamadas, como pedir la palabra, reacciones, una sala de espera y bloquear una llamada.', status: 'in-progress', issues: [10840] },
-    { id: 7, title: 'Visibilidad de publicaciones y borradores', description: 'Guardar publicaciones como borradores y controlar la visibilidad de publicaciones individuales.', status: 'planned', issues: [2198, 4965] },
+    { id: 7, title: 'Visibilidad de publicaciones y borradores', description: 'Guardar publicaciones como borradores y controlar la visibilidad de publicaciones individuales.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
     { id: 3, title: 'Mejorar eventos', description: 'Funciones avanzadas de eventos como listas de asistentes, integración de calendario y recordatorios.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Integración de inicio de sesión único para organizaciones con gestión de usuarios existente.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Notificaciones push', description: 'Notificaciones instantáneas en el dispositivo para nuevas publicaciones, comentarios o mensajes.', status: 'planned', issues: [4327] },

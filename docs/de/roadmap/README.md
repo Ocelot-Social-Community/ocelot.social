@@ -16,12 +16,14 @@ Hier siehst du die wichtigsten geplanten Features und den aktuellen Fortschritt 
   label-planned="Geplant"
   label-previously-completed="Bereits umgesetzt …"
   label-more-planned="… und weitere geplant"
+  label-in-crowdfunding="im Crowdfunding"
+  label-to-crowdfunding="Zur Kampagne"
   :items="[
     { id: 0, title: 'Verbesserte Benachrichtigungen', description: 'Mehr Benachrichtigungstypen und erweiterte Benachrichtigungsfunktionen für eine bessere Nutzererfahrung.', status: 'done', issues: [] },
     { id: 1, title: 'Angepinnte Beiträge in Gruppen', description: 'Wichtige Beiträge können in Gruppen oben angepinnt werden, damit sie sichtbar bleiben.', status: 'done', issues: [6233] },
     { id: 2, title: 'Gruppen-Chat', description: 'Chaträume für Gruppen, damit Mitglieder in Echtzeit miteinander kommunizieren können.', status: 'done', issues: [] },
     { id: 9, title: 'Video-Chat professionalisieren', description: 'Weitere Moderationswerkzeuge und Komfortfunktionen für Videoanrufe, etwa Wortmeldungen, Reaktionen, ein Warteraum und das Sperren eines Anrufs.', status: 'in-progress', issues: [10840] },
-    { id: 7, title: 'Beitrags-Sichtbarkeit & Entwürfe', description: 'Beiträge als Entwurf speichern und die Sichtbarkeit einzelner Beiträge steuern.', status: 'planned', issues: [2198, 4965] },
+    { id: 7, title: 'Beitrags-Sichtbarkeit & Entwürfe', description: 'Beiträge als Entwurf speichern und die Sichtbarkeit einzelner Beiträge steuern.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
     { id: 3, title: 'Veranstaltungen verbessern', description: 'Erweiterte Veranstaltungsfunktionen wie Teilnehmerlisten, Kalenderintegration und Erinnerungen.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Single Sign-On-Anbindung für Organisationen mit bestehender Benutzerverwaltung.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Push-Benachrichtigungen', description: 'Sofortige Benachrichtigungen auf dem Gerät bei neuen Beiträgen, Kommentaren oder Nachrichten.', status: 'planned', issues: [4327] },

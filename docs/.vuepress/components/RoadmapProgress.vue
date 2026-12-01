@@ -44,8 +44,21 @@
           <div class="roadmap-content-header">
             <strong class="roadmap-content-title">{{ item.title }}</strong>
             <span class="roadmap-content-badge" :class="'roadmap-content-badge--' + item.status">
-              {{ statusLabel(item.status) }}
+              {{ statusLabel(item.status) }}<template v-if="crowdfundingLink(item)">, {{ labelInCrowdfunding }}</template>
             </span>
+            <a
+              v-if="crowdfundingLink(item)"
+              :href="crowdfundingLink(item)"
+              class="roadmap-crowdfunding-link"
+              :aria-label="labelToCrowdfunding"
+              :title="labelToCrowdfunding"
+            >
+              <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
           </div>
           <p class="roadmap-content-description">{{ item.description }}</p>
           <div v-if="item.issues && item.issues.length" class="roadmap-content-issues">
@@ -75,6 +88,10 @@
 
 <script setup>
 import { ref, computed, onMounted } from "vue"
+import { useRouteLocale } from "vuepress/client"
+
+import crowdfundingData from "@temp/crowdfunding.campaigns.json" // written by the crowdfunding plugin in config.js
+import { campaignStatus, toIsoDate } from "../crowdfunding.js"
 
 const props = defineProps({
   items: { type: Array, required: true },
@@ -83,7 +100,27 @@ const props = defineProps({
   labelPlanned: { type: String, required: true },
   labelPreviouslyCompleted: { type: String, required: true },
   labelMorePlanned: { type: String, required: true },
+  // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned item whose
+  // `crowdfunding` id (a campaign id from crowdfunding.js) is currently running.
+  labelInCrowdfunding: { type: String, default: null },
+  labelToCrowdfunding: { type: String, default: null },
 })
+
+const locale = useRouteLocale().value.replace(/\//g, "") || "de"
+
+// SSR renders the status as of build time; the client updates it to today.
+const today = ref(crowdfundingData.builtAt)
+onMounted(() => {
+  today.value = toIsoDate(new Date())
+})
+
+const crowdfundingLink = (item) => {
+  if (!item.crowdfunding) return null
+  const campaign = crowdfundingData.campaigns.find((c) => c.id === item.crowdfunding)
+  if (!campaign || campaignStatus(campaign, today.value) !== "running") return null
+  const local = campaign.locales[locale] || campaign.locales.en
+  return local?.path ?? null
+}
 
 const animated = ref(false)
 
@@ -362,6 +399,23 @@ strong.roadmap-content-title {
 .roadmap-content-badge--done        { background: #fef9c3; color: #854d0e; }
 .roadmap-content-badge--in-progress { background: #e0e7ff; color: #4338ca; }
 .roadmap-content-badge--planned     { background: #d1fae5; color: #065f46; }
+
+.roadmap-crowdfunding-link {
+  display: inline-flex;
+  align-items: center;
+  color: #065f46;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.roadmap-crowdfunding-link:hover {
+  opacity: 1;
+}
+
+.roadmap-crowdfunding-icon {
+  width: 14px;
+  height: 14px;
+}
 
 .roadmap-content-description {
   margin: 6px 0 0;
