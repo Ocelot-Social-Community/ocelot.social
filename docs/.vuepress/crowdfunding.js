@@ -9,9 +9,9 @@
 
 export const bankAccount = {
   holder: 'busFaktor() e.V.',
-  iban: 'DE81 5003 1000 1084 5340 01',
-  bic: 'TRODDEF1',
-  bank: 'Triodos Bank N.V.',
+  iban: 'DE39 1203 0000 1314 1177 95',
+  bic: 'BYLADEM1001',
+  bank: 'DKB',
   street: 'Haferstr. 5c',
   zip: '86179',
 }
@@ -22,11 +22,11 @@ export const campaigns = [
     id: 'public-content',
     post: '2026-08-08-crowdfunding-public-content',
     target: 5500,
-    raised: 1870,
+    raised: 2170,
     start: '2026-08-08',
     end: '2026-09-05',
-    extendedUntil: '2026-11-08',
-    asOf: '2026-10-22',
+    extendedUntil: '2026-12-18',
+    asOf: '2026-12-01',
   },
   {
     id: 'chat-for-groups',
