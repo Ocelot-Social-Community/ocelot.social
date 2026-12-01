@@ -18,11 +18,14 @@ Hier siehst du die wichtigsten geplanten Features und den aktuellen Fortschritt 
   label-more-planned="… und weitere geplant"
   label-in-crowdfunding="im Crowdfunding"
   label-to-crowdfunding="Zur Kampagne"
+  label-funded-by-crowdfunding="per Crowdfunding finanziert"
   :visible-done="4"
+  :done-step="4"
+  :planned-step="4"
   :items="[
     { id: 0, title: 'Verbesserte Benachrichtigungen', description: 'Mehr Benachrichtigungstypen und erweiterte Benachrichtigungsfunktionen für eine bessere Nutzererfahrung.', status: 'done', issues: [] },
-    { id: 1, title: 'Angepinnte Beiträge in Gruppen', description: 'Wichtige Beiträge können in Gruppen oben angepinnt werden, damit sie sichtbar bleiben.', status: 'done', issues: [6233] },
-    { id: 2, title: 'Gruppen-Chat', description: 'Chaträume für Gruppen, damit Mitglieder in Echtzeit miteinander kommunizieren können.', status: 'done', issues: [] },
+    { id: 1, title: 'Angepinnte Beiträge in Gruppen', description: 'Wichtige Beiträge können in Gruppen oben angepinnt werden, damit sie sichtbar bleiben.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups' },
+    { id: 2, title: 'Gruppen-Chat', description: 'Chaträume für Gruppen, damit Mitglieder in Echtzeit miteinander kommunizieren können.', status: 'done', issues: [], crowdfunding: 'chat-for-groups' },
     { id: 10, title: 'Rollen & Rechte fürs Netzwerk', description: 'Ein netzwerkweites Rollen- und Rechtesystem, mit dem Communities fein abgestuft steuern, wer welche Funktionen nutzen darf.', status: 'done', issues: [] },
     { id: 11, title: 'Branding-System', description: 'Eigene Brandings als Pakete, mit denen Betreiber Logo, Farben, Texte und mehr für ihr Netzwerk anpassen.', status: 'done', issues: [] },
     { id: 12, title: 'Rollen & Rechte für Gruppen', description: 'Jede Gruppe bekommt eigene Rollen mit feinen Rechten aus Vorlagen des Netzwerks: wer eine Gruppe finden, lesen, beitreten oder in ihr posten darf.', status: 'done', issues: [] },

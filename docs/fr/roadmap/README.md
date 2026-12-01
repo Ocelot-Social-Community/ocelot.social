@@ -18,11 +18,14 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
   label-more-planned="… et d'autres prévus"
   label-in-crowdfunding="dans le financement participatif"
   label-to-crowdfunding="Vers la campagne"
+  label-funded-by-crowdfunding="financé par financement participatif"
   :visible-done="4"
+  :done-step="4"
+  :planned-step="4"
   :items="[
     { id: 0, title: 'Notifications améliorées', description: 'Plus de types de notifications et des fonctionnalités améliorées pour une meilleure expérience utilisateur.', status: 'done', issues: [] },
-    { id: 1, title: 'Publications épinglées dans les groupes', description: 'Les publications importantes peuvent être épinglées en haut des groupes pour rester visibles.', status: 'done', issues: [6233] },
-    { id: 2, title: 'Chat de groupe', description: 'Salons de discussion pour les groupes afin que les membres puissent communiquer en temps réel.', status: 'done', issues: [] },
+    { id: 1, title: 'Publications épinglées dans les groupes', description: 'Les publications importantes peuvent être épinglées en haut des groupes pour rester visibles.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups' },
+    { id: 2, title: 'Chat de groupe', description: 'Salons de discussion pour les groupes afin que les membres puissent communiquer en temps réel.', status: 'done', issues: [], crowdfunding: 'chat-for-groups' },
     { id: 10, title: 'Rôles et permissions', description: 'Un système de rôles et de permissions pour tout le réseau, permettant aux communautés de contrôler finement qui peut utiliser quelles fonctionnalités.', status: 'done', issues: [] },
     { id: 11, title: 'Système de marque', description: 'Des marques personnalisées sous forme de paquets, permettant aux administrateurs d\u0027adapter le logo, les couleurs, les textes et plus encore de leur réseau.', status: 'done', issues: [] },
     { id: 12, title: 'Rôles et droits de groupe', description: 'Chaque groupe obtient ses propres rôles avec des droits précis, configurés à partir de modèles du réseau : qui peut trouver, lire, rejoindre ou publier dans un groupe.', status: 'done', issues: [] },

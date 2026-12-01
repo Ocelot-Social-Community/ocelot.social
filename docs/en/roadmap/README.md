@@ -18,11 +18,14 @@ Here you can see the most important planned features and the current development
   label-more-planned="… and more planned"
   label-in-crowdfunding="in the crowdfunding campaign"
   label-to-crowdfunding="To the campaign"
+  label-funded-by-crowdfunding="funded by crowdfunding"
   :visible-done="4"
+  :done-step="4"
+  :planned-step="4"
   :items="[
     { id: 0, title: 'Improved Notifications', description: 'More notification types and enhanced notification features for a better user experience.', status: 'done', issues: [] },
-    { id: 1, title: 'Pinned Posts in Groups', description: 'Important posts can be pinned to the top of groups so they stay visible.', status: 'done', issues: [6233] },
-    { id: 2, title: 'Group Chat', description: 'Chat rooms for groups so members can communicate with each other in real time.', status: 'done', issues: [] },
+    { id: 1, title: 'Pinned Posts in Groups', description: 'Important posts can be pinned to the top of groups so they stay visible.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups' },
+    { id: 2, title: 'Group Chat', description: 'Chat rooms for groups so members can communicate with each other in real time.', status: 'done', issues: [], crowdfunding: 'chat-for-groups' },
     { id: 10, title: 'Roles & Permissions', description: 'A network-wide role and permission system so communities can finely control who may use which features.', status: 'done', issues: [] },
     { id: 11, title: 'Branding System', description: 'Custom brandings as packages, letting operators adjust their network logo, colors, texts, and more.', status: 'done', issues: [] },
     { id: 12, title: 'Group Roles & Rights', description: 'Every group gets its own roles with fine-grained rights, configured from network templates, deciding who can find, read, join, or post in a group.', status: 'done', issues: [] },

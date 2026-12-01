@@ -18,11 +18,14 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
   label-more-planned="… y más planificado"
   label-in-crowdfunding="en el crowdfunding"
   label-to-crowdfunding="A la campaña"
+  label-funded-by-crowdfunding="financiado por crowdfunding"
   :visible-done="4"
+  :done-step="4"
+  :planned-step="4"
   :items="[
     { id: 0, title: 'Notificaciones mejoradas', description: 'Más tipos de notificaciones y funciones mejoradas para una mejor experiencia de usuario.', status: 'done', issues: [] },
-    { id: 1, title: 'Publicaciones fijadas en grupos', description: 'Las publicaciones importantes se pueden fijar en la parte superior de los grupos para que permanezcan visibles.', status: 'done', issues: [6233] },
-    { id: 2, title: 'Chat de grupo', description: 'Salas de chat para grupos para que los miembros puedan comunicarse en tiempo real.', status: 'done', issues: [] },
+    { id: 1, title: 'Publicaciones fijadas en grupos', description: 'Las publicaciones importantes se pueden fijar en la parte superior de los grupos para que permanezcan visibles.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups' },
+    { id: 2, title: 'Chat de grupo', description: 'Salas de chat para grupos para que los miembros puedan comunicarse en tiempo real.', status: 'done', issues: [], crowdfunding: 'chat-for-groups' },
     { id: 10, title: 'Roles y permisos', description: 'Un sistema de roles y permisos para toda la red, para que las comunidades controlen con precisión quién puede usar cada función.', status: 'done', issues: [] },
     { id: 11, title: 'Sistema de marca', description: 'Marcas propias como paquetes, con las que los administradores ajustan el logo, los colores, los textos y más de su red.', status: 'done', issues: [] },
     { id: 12, title: 'Roles y permisos de grupo', description: 'Cada grupo obtiene sus propios roles con permisos detallados a partir de plantillas de la red: quién puede encontrar, leer, unirse o publicar en un grupo.', status: 'done', issues: [] },
