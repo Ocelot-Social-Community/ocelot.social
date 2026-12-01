@@ -13,23 +13,19 @@ tag:
   - Chat
   - Privacidad
 cover: /blog/ocelot-social-release-v3-22.png
-coverAlt: "Ocelot.social Versión 3.22 Night Watch"
-title: "Ocelot.social 3.22 «Night Watch» – Modo oscuro, y las videollamadas se hacen mayores 🌙"
-description: "Con ocelot.social 3.22 «Night Watch», la red recibe un modo oscuro, las videollamadas reciben una lista de participantes, un chat propio y un lugar junto al feed – y los grupos cerrados y los bloqueos se aplican ahora en el servidor."
+coverAlt: "Ocelot.social Versión 3.22 Herding Cats"
+title: "Ocelot.social 3.22 «Herding Cats» – Modo oscuro, y las videollamadas se hacen mayores 🌙"
+description: "Con ocelot.social 3.22 «Herding Cats», la red recibe un modo oscuro, las videollamadas reciben una lista de participantes, un chat propio y un lugar junto al feed – y los grupos cerrados y los bloqueos se aplican ahora en el servidor."
 ---
 
 <!-- markdownlint-disable no-inline-html first-line-heading -->
 
-Los ocelotes son animales nocturnos – y con *ocelot.social* 3.22 «Night Watch», tu red también puede serlo: por fin hay un modo oscuro. Las videollamadas también dan un gran paso adelante, y entre bastidores el servidor vigila ahora los grupos cerrados y los bloqueos, en lugar de dejarlo en manos de los formularios. 💚
+Los ocelotes son animales nocturnos – y con *ocelot.social* 3.22 «Herding Cats», tu red también puede serlo: por fin hay un modo oscuro. Las videollamadas también dan un gran paso adelante, y entre bastidores el servidor vigila ahora los grupos cerrados y los bloqueos, en lugar de dejarlo en manos de los formularios. 💚
 
-## Lo más destacado: modo oscuro
+## Modo oscuro
 
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--es.png -->
-
-- Toda la red – páginas, chat, videollamadas y mapas – está ahora disponible con un diseño oscuro, con un interruptor para elegir entre claro y oscuro.
-- Los navegadores más antiguos también reciben el diseño oscuro.
-- Las superficies y cintas de color se oscurecen lo justo para seguir siendo fáciles de leer.
-- Cada red decide por sí misma si ofrece el modo oscuro: una red con su propia marca se mantiene clara hasta que activa el modo oscuro.
+Toda la red está ahora también disponible en un diseño oscuro, el llamado «modo oscuro».
+Más sobre esto en esta [entrada](/es/news/2026-12-01-dark-mode/).
 
 ## Videollamadas
 

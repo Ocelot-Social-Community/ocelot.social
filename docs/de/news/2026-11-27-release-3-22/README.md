@@ -13,69 +13,68 @@ tag:
   - Chat
   - Datenschutz
 cover: /blog/ocelot-social-release-v3-22.png
-coverAlt: "Ocelot.social Version 3.22 Night Watch"
-title: "Ocelot.social 3.22 „Night Watch” – Dark Mode, und Videoanrufe werden erwachsen 🌙"
-description: "Mit ocelot.social 3.22 „Night Watch” bekommt das Netzwerk einen Dark Mode, Videoanrufe bekommen eine Teilnehmerliste, einen eigenen Chat und einen Platz neben dem Feed – und geschlossene Gruppen und Blockierungen werden jetzt auf dem Server durchgesetzt."
+coverAlt: "Ocelot.social Version 3.22 Herding Cats"
+title: "Ocelot.social 3.22 „Herding Cats” – Videoanrufe werden erwachsen und der Dark-Mode ist da 🌙"
+description: "Mit ocelot.social 3.22 „Herding Cats” bekommen Videoanrufe eine Teilnehmerliste mit Moderation, einen zum Videoanruf gehörenden Chat-Raum und einen Hinweis auf laufende Videoanrufe neben dem Beitrags-Feed und vieles mehr …"
 ---
 
 <!-- markdownlint-disable no-inline-html first-line-heading -->
 
-Ozelots sind nachtaktiv – und mit *ocelot.social* 3.22 „Night Watch” kann es dein Netzwerk jetzt auch sein: Endlich gibt es einen Dark Mode. Auch Videoanrufe machen einen großen Schritt nach vorn, und im Hintergrund hält jetzt der Server Wache über geschlossene Gruppen und Blockierungen, statt das den Formularen zu überlassen. 💚
-
-## Highlight: Dark Mode
-
-<!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--de.png -->
-
-- Das ganze Netzwerk – Seiten, Chat, Videoanrufe und Karten – gibt es jetzt in einem dunklen Design, mit einem Schalter, um zwischen hell und dunkel zu wählen.
-- Auch ältere Browser bekommen das dunkle Design.
-- Farbige Flächen und Bänder sind gerade so weit abgedunkelt, dass sie gut lesbar bleiben.
-- Jedes Netzwerk entscheidet selbst, ob es den Dark Mode anbietet: Ein Netzwerk mit eigenem Branding bleibt hell, bis es den Dark Mode einschaltet.
+Mit *ocelot.social* 3.22 „Herding Cats” machen Videoanrufe einen großen Schritt nach vorne.
+Sie bekommen eine Teilnehmerliste mit Moderation und einen zum Videoanruf gehörenden Chat-Raum, der unabhängig vom Gruppen-Chat ist.
+Dazu gibt es einen Hinweis auf laufende Videoanrufe neben dem Beitrags-Feed und vieles mehr. 💚
 
 ## Videoanrufe
 
 - Der Anruf bekommt deutlich mehr Platz auf dem Bildschirm und kann in den Vollbildmodus wechseln.
 - Eine Teilnehmerliste mit Filter zeigt, wer im Anruf ist – und dort wird der Anruf auch moderiert.
-- Jeder Anruf hat seinen eigenen Chat, den nur die Teilnehmer des Anrufs teilen und der sich danach herunterladen lässt.
-- Laufende Anrufe werden in einem Dock neben dem Feed angezeigt, so siehst du auf einen Blick, wo gerade gesprochen wird.
+- Jeder Anruf hat seinen eigenen Chat, den nur die Teilnehmer des Anrufs teilen und der sich herunterladen lässt.
+- Laufende Anrufe werden neben dem Beitrags-Feed angezeigt. So siehst du auf einen Blick, wo gerade was läuft.
 - Du wählst selbst, in welcher Videoqualität ein Anruf sendet und empfängt.
-- Kommt dein Computer nicht mehr hinterher, treten die Kameras zurück und sagen dir das – und du kannst es rückgängig machen.
-- Der Ton einer Bildschirmfreigabe ist jetzt zu hören, ein Sprecher, der bei einem Zuhörer nicht mehr ankam, wird wieder verbunden, und das Mikrofon sendet jetzt auch in Sprechpausen weiter, was den Ton zuverlässiger macht (umschaltbar pro Netzwerk und pro Anruf).
+- Kommt dein Computer nicht mehr hinterher, treten die Kameras zurück, um den Ton nicht zu beeinträchtigen. Du kannst es rückgängig machen.
+- Der Ton einer Bildschirmfreigabe kann jetzt auch der Ton mit übermittelt werden.
+- Beim Ausfall der Tonübertragung eines Teilnehmers versucht das System automatisch den Ton wiederherzustellen.
 
 ## Chat
 
 - Jeder Chat behält die Nachricht, die du angefangen, aber noch nicht abgeschickt hast.
+- Das gilt auch für Bilder, die versandt werden sollen.
 - Ein Knopf bringt dich zur ältesten ungelesenen Nachricht.
-- Eine Nachricht im Gruppenchat erreicht jetzt jedes Mitglied live – auch zwei Mitglieder, die einander blockieren oder stummschalten.
+- Eine Nachricht im Gruppenchat erreicht jetzt jedes Mitglied live.
 
 ## Schreiben
 
-- Strg+K (Cmd+K auf dem Mac) öffnet die Link-Eingabe – am markierten Text oder, wenn nichts markiert ist, an der Schreibmarke.
-- Die Menüleiste des Editors bleibt beim Schreiben langer Texte sichtbar.
+- Die Tastenkombination `Strg + K` (`Cmd + K` auf dem Mac) öffnet die Link-Eingabe – am markierten Text oder, wenn nichts markiert ist, an der Schreibmarke.
+- Die Werkzeugleiste des Editors bleibt beim Schreiben langer Texte sichtbar.
 - Unfertige Erwähnungen und Hashtags werden markiert.
-- Die Übersicht der Tastenkürzel zeigt die Tasten deines Systems.
 
 ## Benachrichtigungen
 
-Ein neuer Beitrag oder ein Kommentar, der dich in einem beobachteten Beitrag erwähnt, erscheint jetzt einmal – statt einmal pro Grund.
+Bei einem neuen Beitrag oder Kommentar wirst du nur noch einmal benachrichtigt statt für jeden Grund einzeln.
+
+## Dark-Mode
+
+Das ganze Netzwerk gibt es jetzt auch in einem dunklen Design, dem sogenannten „Dark-Mode”.
+Mehr dazu in diesem [Beitrag](/de/news/2026-12-01-dark-mode/).
 
 ## Rechte und Rollen
 
 - Eine Rolle mit `role.manage` kann jetzt jede Rolle außer dem Inhaber frei gestalten.
 - Die festen Rollen des Netzwerks werden übersetzt angezeigt.
-- Die Rollen-Seite kann ungespeicherte Änderungen verwerfen.
-- Beim Speichern der Rechte einer Gruppe gibt es eine Warnung, bevor das Recht, die Rollen zu bearbeiten, vergeben – oder aufgegeben – wird.
+- Bei ungespeicherten Änderungen auf der Rollen-Seite erhältst du beim Verlassen eine Warnung.
+- Beim Verwalten der Rechte einer Gruppe warnt dich das System, falls du dein Verwaltungsrecht dadurch verlieren würdest oder du anderen dieses Recht zuteilst.
 
-## Datenschutz: geschlossene Gruppen und Blockierungen
+## Datenschutz: Geschlossene Gruppen und Blockierungen
 
-- Der Inhalt einer geschlossenen oder versteckten Gruppe ließ sich auf mehreren Wegen an der Gruppe vorbei erreichen. Diese zehn Wege sind jetzt geschlossen, und wer eine solche Gruppe verlässt, liest ihre Kommentare nicht mehr und wird nicht mehr darüber benachrichtigt.
-- Eine Blockierung beendet Kommentieren und Direktchat jetzt auf dem Server, nicht nur im Formular.
+- Eine Sicherheitslücke, die es ermöglichte, über Umwege auf die Inhalte einer geschlossenen oder versteckten Gruppe zuzugreifen, wurde geschlossen.
+- Das Blockieren eines Nutzers verhindert jetzt auch das Kommentieren und den Direktchat auf dem Server, nicht nur im Browser.
 - Live-Aktualisierungen prüfen deine Rechte nach 30 Sekunden erneut und sofort, wenn sie sich ändern – ein entzogenes Recht liefert also keine Live-Aktualisierungen mehr.
 
 ## Fehlerkorrekturen
 
-- Eine Gruppe lässt sich in einem Netzwerk ohne Kategorien wieder speichern.
-- Avatare zeigen ihre Initialen gut lesbar, solange ihr Bild lädt.
-- Tooltips zeigen ihren Inhalt als Text.
+- In einem Netzwerk ohne Kategorien können Gruppen wieder gespeichert werden.
+- Avatare zeigen ihre Initialen gut lesbar, solange ihr Bild noch am Laden ist.
+- Tooltips zeigen ihren Inhalt als Text statt als HTML-Code (schließt eine Sicherheitslücke).
 - Kleinere Korrekturen an Abständen in Formularen, Feldbeschriftungen und allem, was unter der Kopfzeile haftet.
 
 ## Unter der Haube
