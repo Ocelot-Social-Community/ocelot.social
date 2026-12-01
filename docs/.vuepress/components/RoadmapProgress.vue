@@ -1,5 +1,5 @@
 <template>
-  <div class="roadmap" :class="{ 'roadmap--animated': animated, 'roadmap--expanded': showAllPast || showAllFuture }">
+  <div class="roadmap" :class="{ 'roadmap--animated': animated, 'roadmap--expanded': isExpanded }">
     <div class="roadmap-legend">
       <span class="roadmap-legend-item">
         <span class="roadmap-legend-dot roadmap-legend-dot--done"></span> {{ labelDone }}
@@ -44,8 +44,21 @@
           <div class="roadmap-content-header">
             <strong class="roadmap-content-title">{{ item.title }}</strong>
             <span class="roadmap-content-badge" :class="'roadmap-content-badge--' + item.status">
-              {{ statusLabel(item.status) }}
+              {{ statusLabel(item.status) }}<template v-if="crowdfundingSuffix(item)">, {{ crowdfundingSuffix(item) }}</template>
             </span>
+            <a
+              v-if="crowdfundingLink(item)"
+              :href="crowdfundingLink(item)"
+              class="roadmap-crowdfunding-link"
+              :aria-label="labelToCrowdfunding"
+              :title="labelToCrowdfunding"
+            >
+              <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
           </div>
           <p class="roadmap-content-description">{{ item.description }}</p>
           <div v-if="item.issues && item.issues.length" class="roadmap-content-issues">
@@ -75,6 +88,10 @@
 
 <script setup>
 import { ref, computed, onMounted } from "vue"
+import { useRouteLocale } from "vuepress/client"
+
+import crowdfundingData from "@temp/crowdfunding.campaigns.json" // written by the crowdfunding plugin in config.js
+import { campaignStatus, toIsoDate } from "../crowdfunding.js"
 
 const props = defineProps({
   items: { type: Array, required: true },
@@ -83,7 +100,47 @@ const props = defineProps({
   labelPlanned: { type: String, required: true },
   labelPreviouslyCompleted: { type: String, required: true },
   labelMorePlanned: { type: String, required: true },
+  // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned item whose
+  // `crowdfunding` id (a campaign id from crowdfunding.js) is currently running.
+  labelInCrowdfunding: { type: String, default: null },
+  labelToCrowdfunding: { type: String, default: null },
+  // How many "done" / "planned" items to show before collapsing the rest into
+  // the expandable "previously completed" / "more planned" row.
+  visibleDone: { type: Number, default: 1 },
+  visiblePlanned: { type: Number, default: 1 },
+  // How many more "done" / "planned" items each click on the expandable row reveals.
+  doneStep: { type: Number, default: 4 },
+  plannedStep: { type: Number, default: 4 },
+  // Shown as "<labelDone>, <labelFundedByCrowdfunding>" for a done item whose
+  // `crowdfunding` campaign it shipped for (regardless of that campaign's status today).
+  labelFundedByCrowdfunding: { type: String, default: null },
 })
+
+const locale = useRouteLocale().value.replace(/\//g, "") || "de"
+
+// SSR renders the status as of build time; the client updates it to today.
+const today = ref(crowdfundingData.builtAt)
+onMounted(() => {
+  today.value = toIsoDate(new Date())
+})
+
+const crowdfundingLink = (item) => {
+  if (!item.crowdfunding) return null
+  const campaign = crowdfundingData.campaigns.find((c) => c.id === item.crowdfunding)
+  if (!campaign) return null
+  if (item.status === "done") {
+    const local = campaign.locales[locale] || campaign.locales.en
+    return local?.path ?? null
+  }
+  if (campaignStatus(campaign, today.value) !== "running") return null
+  const local = campaign.locales[locale] || campaign.locales.en
+  return local?.path ?? null
+}
+
+const crowdfundingSuffix = (item) => {
+  if (!crowdfundingLink(item)) return null
+  return item.status === "done" ? props.labelFundedByCrowdfunding : props.labelInCrowdfunding
+}
 
 const animated = ref(false)
 
@@ -93,35 +150,37 @@ onMounted(() => {
   })
 })
 
-const MAX_VISIBLE = 7
-
-const showAllPast = ref(false)
-const showAllFuture = ref(false)
+// Extra items revealed beyond the initial count, one `doneStep`/`plannedStep`
+// batch per click on the "previously completed" / "more planned" row.
+const extraPastShown = ref(0)
+const extraFutureShown = ref(0)
+const isExpanded = computed(() => extraPastShown.value > 0 || extraFutureShown.value > 0)
 
 const allDone = computed(() => props.items.filter(i => i.status === 'done'))
 const allInProgress = computed(() => props.items.filter(i => i.status === 'in-progress'))
 const allPlanned = computed(() => props.items.filter(i => i.status === 'planned'))
 
-const hiddenPastCount = computed(() => Math.max(0, allDone.value.length - 1))
-const hasHiddenPast = computed(() => hiddenPastCount.value > 0 && !showAllPast.value)
+const visiblePastCount = computed(() =>
+  Math.min(allDone.value.length, props.visibleDone + extraPastShown.value),
+)
+const hasHiddenPast = computed(() => visiblePastCount.value < allDone.value.length)
 
 // Basis-Anzahl Planned ohne Expansion
-const basePlannedCount = computed(() => MAX_VISIBLE - 1 - Math.min(1, allInProgress.value.length))
+const basePlannedCount = computed(() => props.visiblePlanned)
+
+const visibleFutureCount = computed(() =>
+  Math.min(allPlanned.value.length, basePlannedCount.value + extraFutureShown.value),
+)
+const hasMorePlanned = computed(() => visibleFutureCount.value < allPlanned.value.length)
 
 const items = computed(() => {
-  const done = showAllPast.value ? allDone.value : allDone.value.slice(-1)
+  const done = allDone.value.slice(-visiblePastCount.value)
   const inProgress = allInProgress.value.slice(0, 1)
-  const maxPlanned = showAllFuture.value ? allPlanned.value.length : basePlannedCount.value
-  return [...done, ...inProgress, ...allPlanned.value.slice(0, maxPlanned)]
+  return [...done, ...inProgress, ...allPlanned.value.slice(0, visibleFutureCount.value)]
 })
 
-const hasMorePlanned = computed(() => {
-  if (showAllFuture.value) return false
-  return allPlanned.value.length > basePlannedCount.value
-})
-
-const expandPast = () => { showAllPast.value = true }
-const expandFuture = () => { showAllFuture.value = true }
+const expandPast = () => { extraPastShown.value += props.doneStep }
+const expandFuture = () => { extraFutureShown.value += props.plannedStep }
 
 const statusLabel = (status) => {
   switch (status) {
@@ -362,6 +421,23 @@ strong.roadmap-content-title {
 .roadmap-content-badge--done        { background: #fef9c3; color: #854d0e; }
 .roadmap-content-badge--in-progress { background: #e0e7ff; color: #4338ca; }
 .roadmap-content-badge--planned     { background: #d1fae5; color: #065f46; }
+
+.roadmap-crowdfunding-link {
+  display: inline-flex;
+  align-items: center;
+  color: #065f46;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.roadmap-crowdfunding-link:hover {
+  opacity: 1;
+}
+
+.roadmap-crowdfunding-icon {
+  width: 14px;
+  height: 14px;
+}
 
 .roadmap-content-description {
   margin: 6px 0 0;
