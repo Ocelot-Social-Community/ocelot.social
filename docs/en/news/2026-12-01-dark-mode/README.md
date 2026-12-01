@@ -21,7 +21,7 @@ Ocelots are night owls – and with *ocelot.social* 3.22 “Herding Cats”, you
 
 ## What Does Dark Mode Bring?
 
-Dark mode is a dark theme that's easier on the eyes and helps you stick to your natural sleep rhythm.
+Dark mode is a dark theme that’s easier on the eyes and helps you stick to your natural sleep rhythm.
 
 <!-- TODO: screenshot dark mode: /blog/release-3.22-dark-mode--en.png -->
 
@@ -32,15 +32,15 @@ Dark mode is a dark theme that's easier on the eyes and helps you stick to your 
 
 ## About Version 3.22
 
-You'll find more information about this version in this [post](/en/news/2026-11-27-release-3-22/).
+You’ll find more information about this version in this [post](/en/news/2026-11-27-release-3-22/).
 
-## What's Next?
+## What’s Next?
 
 As always, you can find the currently planned steps on our [roadmap](/en/roadmap/).
 
 ## Support ocelot.social
 
-Open source thrives on you and the community. If you like *ocelot.social*, we'd appreciate your continued support:
+Open source thrives on you and the community. If you like *ocelot.social*, we’d appreciate your continued support:
 
 - [Donate](/en/donate/)
 - [Contribute](/en/contribute/)
