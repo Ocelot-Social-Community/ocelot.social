@@ -18,6 +18,7 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
   label-more-planned="… y más planificado"
   label-in-crowdfunding="en el crowdfunding"
   label-to-crowdfunding="A la campaña"
+  :visible-done="4"
   :items="[
     { id: 0, title: 'Notificaciones mejoradas', description: 'Más tipos de notificaciones y funciones mejoradas para una mejor experiencia de usuario.', status: 'done', issues: [] },
     { id: 1, title: 'Publicaciones fijadas en grupos', description: 'Las publicaciones importantes se pueden fijar en la parte superior de los grupos para que permanezcan visibles.', status: 'done', issues: [6233] },

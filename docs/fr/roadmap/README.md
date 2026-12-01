@@ -18,6 +18,7 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
   label-more-planned="… et d'autres prévus"
   label-in-crowdfunding="dans le financement participatif"
   label-to-crowdfunding="Vers la campagne"
+  :visible-done="4"
   :items="[
     { id: 0, title: 'Notifications améliorées', description: 'Plus de types de notifications et des fonctionnalités améliorées pour une meilleure expérience utilisateur.', status: 'done', issues: [] },
     { id: 1, title: 'Publications épinglées dans les groupes', description: 'Les publications importantes peuvent être épinglées en haut des groupes pour rester visibles.', status: 'done', issues: [6233] },

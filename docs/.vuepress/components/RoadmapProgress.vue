@@ -104,6 +104,9 @@ const props = defineProps({
   // `crowdfunding` id (a campaign id from crowdfunding.js) is currently running.
   labelInCrowdfunding: { type: String, default: null },
   labelToCrowdfunding: { type: String, default: null },
+  // How many "done" items to show before collapsing the rest into the
+  // expandable "previously completed" row.
+  visibleDone: { type: Number, default: 1 },
 })
 
 const locale = useRouteLocale().value.replace(/\//g, "") || "de"
@@ -139,14 +142,14 @@ const allDone = computed(() => props.items.filter(i => i.status === 'done'))
 const allInProgress = computed(() => props.items.filter(i => i.status === 'in-progress'))
 const allPlanned = computed(() => props.items.filter(i => i.status === 'planned'))
 
-const hiddenPastCount = computed(() => Math.max(0, allDone.value.length - 1))
+const hiddenPastCount = computed(() => Math.max(0, allDone.value.length - props.visibleDone))
 const hasHiddenPast = computed(() => hiddenPastCount.value > 0 && !showAllPast.value)
 
 // Basis-Anzahl Planned ohne Expansion
-const basePlannedCount = computed(() => MAX_VISIBLE - 1 - Math.min(1, allInProgress.value.length))
+const basePlannedCount = computed(() => Math.max(0, MAX_VISIBLE - props.visibleDone - Math.min(1, allInProgress.value.length)))
 
 const items = computed(() => {
-  const done = showAllPast.value ? allDone.value : allDone.value.slice(-1)
+  const done = showAllPast.value ? allDone.value : allDone.value.slice(-props.visibleDone)
   const inProgress = allInProgress.value.slice(0, 1)
   const maxPlanned = showAllFuture.value ? allPlanned.value.length : basePlannedCount.value
   return [...done, ...inProgress, ...allPlanned.value.slice(0, maxPlanned)]

@@ -18,6 +18,7 @@ Hier siehst du die wichtigsten geplanten Features und den aktuellen Fortschritt 
   label-more-planned="… und weitere geplant"
   label-in-crowdfunding="im Crowdfunding"
   label-to-crowdfunding="Zur Kampagne"
+  :visible-done="4"
   :items="[
     { id: 0, title: 'Verbesserte Benachrichtigungen', description: 'Mehr Benachrichtigungstypen und erweiterte Benachrichtigungsfunktionen für eine bessere Nutzererfahrung.', status: 'done', issues: [] },
     { id: 1, title: 'Angepinnte Beiträge in Gruppen', description: 'Wichtige Beiträge können in Gruppen oben angepinnt werden, damit sie sichtbar bleiben.', status: 'done', issues: [6233] },

@@ -18,6 +18,7 @@ Here you can see the most important planned features and the current development
   label-more-planned="… and more planned"
   label-in-crowdfunding="in the crowdfunding campaign"
   label-to-crowdfunding="To the campaign"
+  :visible-done="4"
   :items="[
     { id: 0, title: 'Improved Notifications', description: 'More notification types and enhanced notification features for a better user experience.', status: 'done', issues: [] },
     { id: 1, title: 'Pinned Posts in Groups', description: 'Important posts can be pinned to the top of groups so they stay visible.', status: 'done', issues: [6233] },
