@@ -79,6 +79,10 @@ export default hopeTheme({
           link: '/de/learn/' ,
         },
         {
+          text: 'WikiOcelot',
+          link: '/de/wiki/',
+        },
+        {
           text: 'Crowdfunding',
           link: '/de/crowdfunding/'
         },
@@ -119,9 +123,13 @@ export default hopeTheme({
           text: 'Contribute',
           link: '/en/contribute/'
         },
-        { 
+        {
           text: 'Learn',
           link: '/en/learn/' ,
+        },
+        {
+          text: 'WikiOcelot',
+          link: '/en/wiki/',
         },
         {
           text: 'Crowdfunding',
@@ -164,9 +172,13 @@ export default hopeTheme({
           text: 'Contribuir',
           link: '/es/contribute/'
         },
-        { 
+        {
           text: 'Aprender',
           link: '/es/learn/' ,
+        },
+        {
+          text: 'WikiOcelot',
+          link: '/es/wiki/',
         },
         {
           text: 'Crowdfunding',
@@ -210,9 +222,13 @@ export default hopeTheme({
           text: 'Contribuer',
           link: '/fr/contribute/'
         },
-        { 
+        {
           text: 'Apprendre',
           link: '/fr/learn/' ,
+        },
+        {
+          text: 'WikiOcelot',
+          link: '/fr/wiki/',
         },
         {
           text: 'Financement participatif',
