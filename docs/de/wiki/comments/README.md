@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Kommentare"
 description: "Du kannst die Beiträge und Kommentare von Dir und anderen Benutzern kommentieren."

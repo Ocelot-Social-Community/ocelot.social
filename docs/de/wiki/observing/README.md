@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Beobachten"
 description: "Beobachtest Du Beiträge, so wirst Du bei neuen Kommentaren benachrichtigt."

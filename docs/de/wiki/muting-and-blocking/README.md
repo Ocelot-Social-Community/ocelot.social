@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Stummschalten und Blockieren"
 description: "Das Netzwerk bietet Dir zwei Möglichkeiten an, mit denen Du die Sichtbarkeit der Beiträge von Benutzern und die Interaktion mit Benutzern einschränken kannst:…"

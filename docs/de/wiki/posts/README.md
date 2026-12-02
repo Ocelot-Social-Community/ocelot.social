@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Beiträge"
 description: "So erstellst, bearbeitest und formatierst Du Beiträge in einem ocelot.social-Netzwerk."

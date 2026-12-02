@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Comments"
 description: "You can comment your own or other user’s posts and comments."

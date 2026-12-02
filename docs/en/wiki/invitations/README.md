@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Invitations"
 description: "You can invite other people to join the network as a user."

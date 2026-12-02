@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Wer ist der Benutzer „Anonymus”?"
 description: "Der Profilname Anonymus erscheint:"

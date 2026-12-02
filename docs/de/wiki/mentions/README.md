@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Benutzer erwähnen und benachrichtigen"
 description: "Mit sogenannten Mentions (Erwähnungen) kannst Du Benutzer des Netzwerk erwähnen und benachrichtigen."

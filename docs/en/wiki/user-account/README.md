@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "User Account"
 description: "Depending on the network configuration you can:"

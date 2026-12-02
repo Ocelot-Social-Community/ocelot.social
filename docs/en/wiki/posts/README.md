@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Posts"
 description: "How to create, edit and format posts on an ocelot.social network."
@@ -35,7 +34,7 @@ Only use images for which you have the rights to use. For licenced images adhere
 3. If you like to use emojis but can’t insert them directly copy them from a site on the Internet such as [Emojipedia](https://emojipedia.org/).
 
 #### 4.2 Embedding content (pictures, videos and audio files)
-[More information](/de/wiki/sharing-pictures-videos-and-audios/)
+[More information](/en/wiki/sharing-pictures-videos-and-audios/)
 
 #### 4.3 Mention other users
 [More information](/en/wiki/mentions/)

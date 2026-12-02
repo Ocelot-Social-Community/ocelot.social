@@ -1,12 +1,17 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: es-ES
 title: "Iniciar y cerrar sesión"
-description: "Esta página de la wiki aún no está traducida al español."
+description: "Como usuario registrado, puedes iniciar sesión en https://ocelot.social/login (sustituye ocelot.social por el dominio real) con tu correo electrónico y tu contraseña."
 ---
 
-Esta página aún no está traducida al español.
+## Cómo iniciar sesión
+Como usuario registrado, puedes iniciar sesión en https://ocelot.social/login (sustituye ocelot.social por el dominio real) con tu correo electrónico y tu contraseña.
 
-Puedes leerla en [inglés](/en/wiki/login-and-logout/) o en [alemán](/de/wiki/login-and-logout/).
+Si olvidaste tu contraseña, consulta nuestra página de [solución de problemas](/es/wiki/trouble-shooting/#«olvide-mi-contrasena»).
+
+Si quieres registrarte para obtener una cuenta de usuario, [haz clic aquí](/es/wiki/user-account/#registrarse-para-obtener-una-cuenta).
+
+## Cómo cerrar sesión
+Si has iniciado sesión, haz clic en la imagen de perfil en la parte superior derecha de la página y selecciona `Cerrar sesión`.

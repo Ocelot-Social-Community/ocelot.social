@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Searching"
 description: "In the network you can search for posts, hashtags and users."

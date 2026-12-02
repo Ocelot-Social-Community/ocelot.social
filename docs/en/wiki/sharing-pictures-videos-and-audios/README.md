@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "How to share a picture, video or audio file"
 description: "Media files like pictures, videos and audio files can’t be uploaded directly into the network. Instead, you can upload them on suitable websites and platforms…"

@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Tags"
 description: "Tags or hashtags are special keyword that help users to easily find content in social networks. Hash means the number sign (#) which is the prefix of those key…"

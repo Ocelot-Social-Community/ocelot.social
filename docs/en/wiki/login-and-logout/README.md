@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Login and logout"
 description: "As a registered user, you can login at https://ocelot.social/login (replace ocelot.social by the actual domain) using your e-mail address and your password."

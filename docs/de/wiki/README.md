@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "WikiOcelot"
 description: "WikiOcelot sammelt die ausführliche Dokumentation unserer Community-Wiki zu den Funktionen von ocelot.social, übersichtlich auf dieser Seite."

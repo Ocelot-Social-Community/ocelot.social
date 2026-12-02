@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Einloggen und Ausloggen"
 description: "Wenn Du schon als Benutzerin/Benutzer registriert bist, kannst Du auf https://ocelot.social/login (ersetze ocelot.social durch die betreffende Domain) und Dein…"

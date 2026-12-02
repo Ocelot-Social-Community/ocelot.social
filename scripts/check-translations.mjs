@@ -2,12 +2,12 @@
 // Checks that the language versions under docs/ are translations of one another:
 //   1. every page exists in every locale required for its section (see FALLBACK_SECTIONS
 //      below): a news article needs English only, the build stubs the other locales with
-//      it (docs/.vuepress/config.js); a wiki page was authored natively in English and
-//      German, so both are required, while Spanish and French are optional;
+//      it (docs/.vuepress/config.js); every other section, including the wiki, requires
+//      all four locales;
 //   2. the versions of a page share their structure: the heading outline, the number of
 //      links and images per section, the front matter keys and the layout values - except
-//      for a fallback section's optional locales, which aren't translations of the
-//      reference locale and so aren't held to its structure,
+//      for a structurally exempt section (see STRUCTURAL_EXEMPT_PREFIXES below), which
+//      isn't held to the reference locale's structure,
 //   3. every anchor a page links to exists, on the page itself or on another docs page.
 // The wording is not compared, so a typo fix or a rephrasing in one language passes.
 //
@@ -23,17 +23,18 @@ import { slugify } from '@mdit-vue/shared'
 const DOCS = 'docs'
 const LOCALES = ['de', 'en', 'es', 'fr']
 const REFERENCE = 'en'
-// Sections that aren't written as parallel translations of one another: some locales hold
-// original content (`required`), the others are optional (a stub, a redirect, or a short
-// "not translated yet" page) and are not compared structurally against the reference locale.
-// News articles only need English (other locales build a stub from it, see config.js); wiki
-// pages were authored natively in English and German both, so both are required.
-const FALLBACK_SECTIONS = [
-  { prefix: 'news/', required: [REFERENCE] },
-  { prefix: 'wiki/', required: [REFERENCE, 'de'] },
-]
+// News articles only need English to exist; the build stubs the other locales with it
+// (docs/.vuepress/config.js), so a real page in another locale is optional there.
+const FALLBACK_SECTIONS = [{ prefix: 'news/', required: [REFERENCE] }]
 const requiredLocalesFor = (page) => FALLBACK_SECTIONS.find((s) => page.startsWith(s.prefix))?.required ?? LOCALES
-const isStructurallyExempt = (page) => FALLBACK_SECTIONS.some((s) => page.startsWith(s.prefix))
+// Sections whose locales aren't held to the reference locale's heading outline and
+// per-section link/image counts. Wiki pages were authored natively in English and German
+// side by side (not translated from one another), so German's structure doesn't match
+// English's; Spanish and French are real translations but share the exemption for
+// simplicity, so a faithful translation's minor structural differences (a sentence split
+// differently, etc.) don't fail the build.
+const STRUCTURAL_EXEMPT_PREFIXES = ['news/', 'wiki/']
+const isStructurallyExempt = (page) => STRUCTURAL_EXEMPT_PREFIXES.some((prefix) => page.startsWith(prefix))
 // Front matter that sets the layout must not differ; text values (title, tags, …) may.
 const LAYOUT_KEYS = ['home', 'article', 'sidebar', 'icon', 'date', 'layout', 'index', 'order', 'dir']
 const STUB = 'README.stub.md'

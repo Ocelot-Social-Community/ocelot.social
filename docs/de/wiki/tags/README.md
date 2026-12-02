@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Tags"
 description: "Tags oder Hashtags (englisch ausgesprochen) sind besondere Stichwörter, die das Auffinden von Inhalten in Sozialen Netzwerken erleichtern. Das Anklicken eines…"

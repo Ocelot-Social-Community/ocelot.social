@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Frequently asked questions (FAQ)"
 description: "Answers to the most frequently asked questions about ocelot.social."

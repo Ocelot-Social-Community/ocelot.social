@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Who is user “Anonymous”?"
 description: "The profile name Anonymous appears on:"

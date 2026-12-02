@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: fr-FR
 title: "WikiOcelot"
 description: "WikiOcelot réunit sur cette page la documentation détaillée de notre wiki communautaire sur les fonctionnalités d’ocelot.social."
@@ -17,6 +16,6 @@ Bienvenue sur **WikiOcelot**. Ces pages proviennent du wiki communautaire d’oc
 * [Guide d’utilisation](/fr/wiki/user-guide/)
 * [Questions fréquentes (FAQ)](/fr/wiki/faq/)
 
-Le wiki n’est pas encore entièrement traduit en français ; chaque page renvoie à sa version en anglais ou en allemand.
+Le guide d’utilisation renvoie à tous les autres sujets, des publications et commentaires aux groupes, au chat et à la carte.
 
 Tu veux aider à maintenir ou traduire ces pages ? [Participe !](/fr/contribute/)

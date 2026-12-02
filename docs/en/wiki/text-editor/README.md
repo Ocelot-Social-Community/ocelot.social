@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Text editor"
 description: "Ocelot.Social networks feature a simple text editor that helps you creating your posts and comments, formatting text, inserting links and more."

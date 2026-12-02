@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Abbreviations and Terms (Glossary)"
 description: "This glossary should help you to understand special terms on ocelot.social networks."

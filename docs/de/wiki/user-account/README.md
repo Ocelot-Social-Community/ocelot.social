@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Benutzerkonto"
 description: "Je nach Konfiguration des Netzwerks kannst Du Dich:"

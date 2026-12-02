@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Screenshots"
 description: "Ocelot.social version 2.4.0"

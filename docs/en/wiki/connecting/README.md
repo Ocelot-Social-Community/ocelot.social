@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Connecting with users"
 description: "How to connect with other users: chatting, commenting, mentioning, following and more."

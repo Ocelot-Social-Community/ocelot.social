@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "About ocelot.social"
 description: "ocelot.social is open-source program code that is freely available to run social networks. Its development is supported by a community of programmers and inter…"

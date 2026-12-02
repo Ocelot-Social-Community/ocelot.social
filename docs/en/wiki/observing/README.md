@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Observing"
 description: "If you observe a post you will be notified about new comments."

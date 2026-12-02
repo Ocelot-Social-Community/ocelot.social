@@ -1,12 +1,12 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: es-ES
 title: "Invitaciones"
-description: "Esta página de la wiki aún no está traducida al español."
+description: "Puedes invitar a otras personas a unirse a la red como usuarios."
 ---
 
-Esta página aún no está traducida al español.
-
-Puedes leerla en [inglés](/en/wiki/invitations/) o en [alemán](/de/wiki/invitations/).
+Puedes invitar a otras personas a unirse a la red como usuarios.
+1. Si has iniciado sesión, haz clic en el icono de invitación junto a tu imagen de perfil en la cabecera de la página.
+2. Haz clic en `copiar enlace de invitación`.
+3. Pega el enlace en un correo electrónico o mensaje y envíalo a los amigos a los que quieras invitar.

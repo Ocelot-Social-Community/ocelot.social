@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Über ocelot.social"
 description: "ocelot.social ist ein Open-Source-Programm-Code, der frei zum Betrieb von sozialen Netzwerken verfügbar ist. Seine Entwicklung wird von einer Community aus Pro…"

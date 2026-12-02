@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Melden von Verstößen"
 description: "Du kannst Beiträge und Kommentare, die gegen die Regeln des Netzwerks verstoßen, der Moderation melden."

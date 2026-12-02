@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Muting and blocking"
 description: "The networks provides two ways on how you can limit the visibility of user’s posts and the interaction with other users: Muting and blocking."

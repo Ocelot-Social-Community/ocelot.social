@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Benutzerprofil"
 description: "Jeder Benutzer des Netzwerks hat eine Profilseite, die von allen im Netzwerk gesehen werden kann."

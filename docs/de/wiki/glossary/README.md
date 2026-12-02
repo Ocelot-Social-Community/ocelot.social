@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Abkürzungen und Begriffe (Glossar)"
 description: "Dieses Glossar soll Dir helfen, die auf ocelot.social-Netzwerken verwendeten Begriffe zu verstehen."

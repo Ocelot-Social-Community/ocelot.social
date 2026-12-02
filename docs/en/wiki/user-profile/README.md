@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "User profile"
 description: "Every user of the network has a profile page which can be seen by all other users of the network."

@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Benutzeranleitung"
 description: "Überblick über die Themen der Benutzeranleitung: Konto, Beiträge, Nutzer, Gruppen, Chat und Karte."

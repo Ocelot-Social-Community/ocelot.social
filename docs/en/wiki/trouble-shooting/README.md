@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Trouble shooting at login"
 description: "If you cannot log into the network these tips can help you:"

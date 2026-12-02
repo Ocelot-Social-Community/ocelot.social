@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Empfehlungen"
 description: "Benutzer können Beiträge empfehlen. Jeder Beitrag hat einen Empfehlen-Button (Herz), mit dem Du den Beitrag der Community empfehlen kannst."

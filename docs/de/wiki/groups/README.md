@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Gruppen"
 description: "So findest, trittst bei und erstellst Du Gruppen in einem ocelot.social-Netzwerk."

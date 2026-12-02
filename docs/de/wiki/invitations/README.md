@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Einladungen"
 description: "Du kannst Freunde einladen, sich als Benutzer zu registrieren."

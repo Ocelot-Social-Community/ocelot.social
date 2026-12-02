@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Shouts"
 description: "Recommendations are called shouts. Every single post features a shout button (heart) for recommending the post to the community."

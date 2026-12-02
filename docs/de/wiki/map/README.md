@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Karte"
 description: "Ab Version 2.4.0 ist eine Landkarte verfügbar."

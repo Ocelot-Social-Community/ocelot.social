@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Suchen"
 description: "Im Netzwerk kannst Du nach Beiträgen, Hashtags und Benutzern suchen."

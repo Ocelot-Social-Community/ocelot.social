@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Following users"
 description: "By following other users you can filter their posts on the post overview page and you get notified about their new posts."

@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "User guide"
 description: "An overview of the user guide topics: account, posts, users, groups, chat and the map."

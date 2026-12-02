@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Login-Probleme lösen"
 description: "Falls Du Dich nicht ins Netzwerk einloggen kannst, dann können Dir diese Tipps weiterhelfen:"

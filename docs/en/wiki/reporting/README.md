@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Reporting"
 description: "You can report posts or comments that violate the network’s rules to the moderators."

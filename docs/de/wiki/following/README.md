@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Benutzern folgen"
 description: "Indem Du anderen Benutzern folgst, kannst Du deren Beiträge auf der Beitragsübersicht filtern und wirst über ihre neuen Beiträge benachrichtigt."

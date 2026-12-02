@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Veranstaltungen"
 description: "So erstellst, besuchst und verwaltest Du Veranstaltungen in einem ocelot.social-Netzwerk."

@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Bilder, Videos und Audiodateien teilen"
 description: "Medien wie Bilder, Videos und Autodateien können nicht direkt ins Netzwerk geladen werden. Jedoch kannst Du sie auf entsprechenden Webseiten und Plattformen ho…"

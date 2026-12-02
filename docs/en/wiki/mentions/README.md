@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Mentioning and notifying users"
 description: "With mentions you can mention and notify users of the network in your posts and comments."

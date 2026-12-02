@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Vernetze Dich mit Benutzern"
 description: "So vernetzt Du Dich mit anderen Nutzern: Chat, Kommentare, Erwähnungen, Folgen und mehr."

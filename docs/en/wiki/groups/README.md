@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Groups"
 description: "How to find, join and create groups on an ocelot.social network."

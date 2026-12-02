@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Chat"
 description: "As of version 3.0.0 you can chat with other users in the network. 1:1 chats with text messages including emojis are possible."

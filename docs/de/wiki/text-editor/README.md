@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Texteditor"
 description: "In einem Ocelot.Social-Netzwerk steht Dir ein Texteditor zur Verfügung, mit dem Du Beiträge und Kommentare schreiben, Texte formatieren und  Links einfügen kan…"

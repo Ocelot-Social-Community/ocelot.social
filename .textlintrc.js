@@ -23,8 +23,9 @@ module.exports = {
     'no-zero-width-spaces': true,
     'doubled-spaces': true,
     'common-misspellings': {
-      // Misspellings to be ignored (case-insensitive)
-      ignore: ['Autor', 'Exemple'],
+      // Misspellings to be ignored (case-insensitive) - legitimate French/Spanish/German
+      // words the English dictionary mistakes for misspellings of an English word.
+      ignore: ['Autor', 'Exemple', 'correspondant', 'correspondants', 'existant', 'facilites', 'momento'],
     },
     'write-good': false,
     'apostrophe': true,

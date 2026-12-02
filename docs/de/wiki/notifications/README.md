@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: de-DE
 title: "Benachrichtigungen"
 description: "Du kannst auf zwei Arten benachrichtigt werden:"

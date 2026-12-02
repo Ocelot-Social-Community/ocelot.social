@@ -1,7 +1,6 @@
 ---
 home: false
 article: false
-sidebar: false
 lang: en-US
 title: "Events"
 description: "How to create, join and manage events on an ocelot.social network."
