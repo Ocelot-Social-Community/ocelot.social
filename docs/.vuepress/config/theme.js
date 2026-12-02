@@ -100,21 +100,21 @@ export default hopeTheme({
           link: '/de/roadmap/'
         },
         {
-          text: 'Mitmachen',
+          text: 'Einstieg',
           children: [
             { text: 'Loslegen', link: '/de/get-started/' },
             { text: 'Mitmachen', link: '/de/contribute/' },
           ],
         },
         {
-          text: 'Lernen',
+          text: 'Wissen',
           children: [
             { text: 'Lernen', link: '/de/learn/' },
             { text: 'WikiOcelot', link: '/de/wiki/' },
           ],
         },
         {
-          text: 'Kontakt',
+          text: 'Info',
           children: [
             { text: 'Kontakt', link: '/de/contact/' },
             { text: 'Spenden', link: '/de/donate/' },
@@ -158,14 +158,14 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Learn',
+          text: 'Resources',
           children: [
             { text: 'Learn', link: '/en/learn/' },
             { text: 'WikiOcelot', link: '/en/wiki/' },
           ],
         },
         {
-          text: 'Contact',
+          text: 'Info',
           children: [
             { text: 'Contact', link: '/en/contact/' },
             { text: 'Donate', link: '/en/donate/' },
@@ -209,14 +209,14 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Aprender',
+          text: 'Recursos',
           children: [
             { text: 'Aprender', link: '/es/learn/' },
             { text: 'WikiOcelot', link: '/es/wiki/' },
           ],
         },
         {
-          text: 'Contacto',
+          text: 'Info',
           children: [
             { text: 'Contacto', link: '/es/contact/' },
             { text: 'Donar', link: '/es/donate/' },
@@ -261,14 +261,14 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Apprendre',
+          text: 'Ressources',
           children: [
             { text: 'Apprendre', link: '/fr/learn/' },
             { text: 'WikiOcelot', link: '/fr/wiki/' },
           ],
         },
         {
-          text: 'Contact',
+          text: 'Infos',
           children: [
             { text: 'Contact', link: '/fr/contact/' },
             { text: 'Donner', link: '/fr/donate/' },
