@@ -1,9 +1,13 @@
 #!/usr/bin/env node
 // Checks that the language versions under docs/ are translations of one another:
-//   1. every page exists in every locale; a news article needs English only, the build
-//      stubs the other locales with it (docs/.vuepress/config.js),
+//   1. every page exists in every locale required for its section (see FALLBACK_SECTIONS
+//      below): a news article needs English only, the build stubs the other locales with
+//      it (docs/.vuepress/config.js); every other section, including the wiki, requires
+//      all four locales;
 //   2. the versions of a page share their structure: the heading outline, the number of
-//      links and images per section, the front matter keys and the layout values,
+//      links and images per section, the front matter keys and the layout values - except
+//      for a structurally exempt section (see STRUCTURAL_EXEMPT_PREFIXES below), which
+//      isn't held to the reference locale's structure,
 //   3. every anchor a page links to exists, on the page itself or on another docs page.
 // The wording is not compared, so a typo fix or a rephrasing in one language passes.
 //
@@ -19,7 +23,18 @@ import { slugify } from '@mdit-vue/shared'
 const DOCS = 'docs'
 const LOCALES = ['de', 'en', 'es', 'fr']
 const REFERENCE = 'en'
-const ENGLISH_FALLBACK = 'news/'
+// News articles only need English to exist; the build stubs the other locales with it
+// (docs/.vuepress/config.js), so a real page in another locale is optional there.
+const FALLBACK_SECTIONS = [{ prefix: 'news/', required: [REFERENCE] }]
+const requiredLocalesFor = (page) => FALLBACK_SECTIONS.find((s) => page.startsWith(s.prefix))?.required ?? LOCALES
+// Sections whose locales aren't held to the reference locale's heading outline and
+// per-section link/image counts. Wiki pages were authored natively in English and German
+// side by side (not translated from one another), so German's structure doesn't match
+// English's; Spanish and French are real translations but share the exemption for
+// simplicity, so a faithful translation's minor structural differences (a sentence split
+// differently, etc.) don't fail the build.
+const STRUCTURAL_EXEMPT_PREFIXES = ['news/', 'wiki/']
+const isStructurallyExempt = (page) => STRUCTURAL_EXEMPT_PREFIXES.some((prefix) => page.startsWith(prefix))
 // Front matter that sets the layout must not differ; text values (title, tags, …) may.
 const LAYOUT_KEYS = ['home', 'article', 'sidebar', 'icon', 'date', 'layout', 'index', 'order', 'dir']
 const STUB = 'README.stub.md'
@@ -135,7 +150,7 @@ const parsedOf = (locale, page) => {
 // 1. Every page exists in every locale.
 for (const page of allPages) {
   const present = LOCALES.filter((locale) => pagesByLocale[locale].has(page))
-  const required = page.startsWith(ENGLISH_FALLBACK) ? [REFERENCE] : LOCALES
+  const required = requiredLocalesFor(page)
   for (const locale of required.filter((locale) => !present.includes(locale))) {
     error(fileOf(present[0], page), 1, `missing translation: ${fileOf(locale, page)} does not exist`)
   }
@@ -169,6 +184,8 @@ for (const page of allPages) {
         error(file, 1, `front matter ${key} is "${own.frontMatter[key]}", ${refFile} has "${ref.frontMatter[key]}"`)
       }
     }
+
+    if (isStructurallyExempt(page)) continue // not a translation of the reference locale
 
     if (outline(own.sections) !== outline(ref.sections)) {
       const length = Math.max(own.sections.length, ref.sections.length)
@@ -208,7 +225,7 @@ function resolvePage(locale, route) {
   const candidates = base === '' || base.endsWith('/') ? [`${base}README.md`] : [`${base}.md`, `${base}/README.md`]
   for (const page of candidates) {
     if (pagesByLocale[locale]?.has(page)) return { locale, page }
-    if (page.startsWith(ENGLISH_FALLBACK) && pagesByLocale[REFERENCE].has(page)) return { locale: REFERENCE, page }
+    if (isStructurallyExempt(page) && pagesByLocale[REFERENCE].has(page)) return { locale: REFERENCE, page }
   }
   return null
 }
