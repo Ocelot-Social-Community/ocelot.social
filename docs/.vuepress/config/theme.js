@@ -92,6 +92,10 @@ export default hopeTheme({
           link: '/de/features/'
         },
         {
+          text: 'Crowdfunding',
+          link: '/de/crowdfunding/'
+        },
+        {
           text: 'Roadmap',
           link: '/de/roadmap/'
         },
@@ -110,15 +114,13 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Unterstützen',
-          children: [
-            { text: 'Crowdfunding', link: '/de/crowdfunding/' },
-            { text: 'Spenden', link: '/de/donate/' },
-          ],
-        },
-        {
           text: 'Kontakt',
-          link: '/de/contact/'
+          children: [
+            { text: 'Kontakt', link: '/de/contact/' },
+            { text: 'Spenden', link: '/de/donate/' },
+            { text: 'Impressum', link: '/de/imprint/' },
+            { text: 'Datenschutz', link: '/de/privacy-policy/' },
+          ],
         },
       ],
       sidebar: {
@@ -141,6 +143,10 @@ export default hopeTheme({
           link: '/en/features/'
         },
         {
+          text: 'Crowdfunding',
+          link: '/en/crowdfunding/'
+        },
+        {
           text: 'Roadmap',
           link: '/en/roadmap/'
         },
@@ -159,15 +165,13 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Support',
-          children: [
-            { text: 'Crowdfunding', link: '/en/crowdfunding/' },
-            { text: 'Donate', link: '/en/donate/' },
-          ],
-        },
-        {
           text: 'Contact',
-          link: '/en/contact/'
+          children: [
+            { text: 'Contact', link: '/en/contact/' },
+            { text: 'Donate', link: '/en/donate/' },
+            { text: 'Imprint', link: '/en/imprint/' },
+            { text: 'Privacy Policy', link: '/en/privacy-policy/' },
+          ],
         },
       ],
       sidebar: {
@@ -178,7 +182,7 @@ export default hopeTheme({
       lang: 'es-ES', // se establecerá como el atributo lang en <html>
       title: 'Ocelot.Social',
       description: 'Ocelot.Social: software libre y de código abierto para crear y gestionar tu propia red social.',
-      copyright: '&copy; por <a href="https://busfaktor.org" target="_blank">busFaktor() e.V.</a> & Amigos | <a href="/en/imprint/">Aviso legal</a> | <a href="/en/privacy-policy/">Política de Privacidad</a>',
+      copyright: '&copy; por <a href="https://busfaktor.org" target="_blank">busFaktor() e.V.</a> & Amigos | <a href="/es/imprint/">Aviso legal</a> | <a href="/es/privacy-policy/">Política de Privacidad</a>',
       footer: 'Liberado bajo la <a class="vt-link link link" href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener noreferrer"><!--[-->Licencia MIT<!--]--><!----></a>.',
       navbar: [
         {
@@ -188,6 +192,10 @@ export default hopeTheme({
         {
           text: 'Funcionalidades',
           link: '/es/features/'
+        },
+        {
+          text: 'Crowdfunding',
+          link: '/es/crowdfunding/'
         },
         {
           text: 'Roadmap',
@@ -208,15 +216,13 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Apoyar',
-          children: [
-            { text: 'Crowdfunding', link: '/es/crowdfunding/' },
-            { text: 'Donar', link: '/es/donate/' },
-          ],
-        },
-        {
           text: 'Contacto',
-          link: '/es/contact/'
+          children: [
+            { text: 'Contacto', link: '/es/contact/' },
+            { text: 'Donar', link: '/es/donate/' },
+            { text: 'Aviso legal', link: '/es/imprint/' },
+            { text: 'Política de privacidad', link: '/es/privacy-policy/' },
+          ],
         },
       ],
       sidebar: {
@@ -240,6 +246,10 @@ export default hopeTheme({
           link: '/fr/features/'
         },
         {
+          text: 'Financement participatif',
+          link: '/fr/crowdfunding/'
+        },
+        {
           text: 'Roadmap',
           link: '/fr/roadmap/'
         },
@@ -258,15 +268,13 @@ export default hopeTheme({
           ],
         },
         {
-          text: 'Soutenir',
-          children: [
-            { text: 'Financement participatif', link: '/fr/crowdfunding/' },
-            { text: 'Donner', link: '/fr/donate/' },
-          ],
-        },
-        {
           text: 'Contact',
-          link: '/fr/contact/'
+          children: [
+            { text: 'Contact', link: '/fr/contact/' },
+            { text: 'Donner', link: '/fr/donate/' },
+            { text: 'Mentions légales', link: '/fr/imprint/' },
+            { text: 'Protection des données', link: '/fr/privacy-policy/' },
+          ],
         },
       ],
       sidebar: {

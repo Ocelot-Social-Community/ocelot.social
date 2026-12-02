@@ -103,7 +103,7 @@ Les réseaux *ocelot.social* sont disponible en tant que Progressive Web App (PW
 - Android
 - iOS
 
-→ [Instructions dans le wiki (en anglais)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
+→ [Instructions dans WikiOcelot](/fr/wiki/faq/#existe-t-il-une-application-mobile)
 
 ## Donner
 

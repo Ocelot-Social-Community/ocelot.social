@@ -17,8 +17,8 @@ As a user, operator or developer, you can find more information about *ocelot.so
 
 ### User Guide
 
-<https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Guide>
+[WikiOcelot: User Guide](/en/wiki/user-guide/)
 
 ### FAQ
 
-<https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ>
+[WikiOcelot: FAQ](/en/wiki/faq/)

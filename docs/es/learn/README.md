@@ -17,8 +17,8 @@ Como usuario, operador o desarrollador, aquí puedes encontrar más información
 
 ### Guía del Usuario
 
-<https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Guide>
+[WikiOcelot: Guía de usuario](/es/wiki/user-guide/)
 
 ### Preguntas Frecuentes (FAQ)
 
-<https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ>
+[WikiOcelot: FAQ](/es/wiki/faq/)

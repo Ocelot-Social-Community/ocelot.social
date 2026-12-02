@@ -47,7 +47,7 @@ Bist du Mitglied eines Netzwerks, dann möchtest du dort interessanten Menschen 
 Mit mehr Nutzern wird dein Netzwerk dynamisch und vielfältig.
 
 - Erzähle deinen Freunden und Verwandten vom Netzwerk.
-- Lade sie ins Netzwerk ein (→ [Anleitung im Wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Invitations)).
+- Lade sie ins Netzwerk ein (→ [Anleitung im WikiOcelot](/de/wiki/invitations/)).
 - Veröffentliche den Link zum Netzwerk auf deiner Website, deinem Blog oder in anderen sozialen Netzwerken.
 - Berichte vor Publikum vom Netzwerk.
 
@@ -76,7 +76,7 @@ Ob Verein, Bewegung oder Institution – *ocelot.social* kann als soziales Netzw
 ### Verbessere die Software
 
 - Hast du einen Fehler im Netzwerk gefunden, dann melde ihn unseren Entwicklern:
-  - [Anleitung im Wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#wie-kann-ich-einen-fehler-des-netzwerks-melden)
+  - [Anleitung im WikiOcelot](/de/wiki/faq/#wie-kann-ich-einen-fehler-des-netzwerks-melden)
   - [Issue im Repository erstellen](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/new/choose)
 - Möchtest du gute Ideen und Vorschläge zur Verbesserung der Software einbringen, dann [kontaktiere](/de/contact/) uns gerne.
 
@@ -86,13 +86,13 @@ Wir suchen Nutzer, welche die neuen Funktionen der nächsten Softwareversion tes
 
 ### Schreibst du gerne?
 
-- Hilf mit, die Benutzeranleitung zu schreiben (→ [Anleitung im Wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Wiki:Editor's-Guide)).
+- Hilf mit, die Benutzeranleitung zu schreiben (→ [WikiOcelot](/de/wiki/)).
 - Hilf mit, die Kommunikationskanäle der Software *ocelot.social* und unserer Entwicklergemeinschaft [busFaktor() e.V.](https://busfaktor.org/de/) zu pflegen und vielfältig zu beleben.
 
 ### Sprichst du eine Fremdsprache?
 
 Das Netzwerk ist in [mehreren Sprachen](/de/features/#sprachen) verfügbar.
-Möchtest du mithelfen die Benutzeroberfläche oder [Benutzeranleitung im Wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:Wiki:Editor's-Guide) zu übersetzen, zu vervollständigen oder zu verbessern, dann kontaktiere uns gerne.
+Möchtest du mithelfen die Benutzeroberfläche oder [Benutzeranleitung im WikiOcelot](/de/wiki/) zu übersetzen, zu vervollständigen oder zu verbessern, dann kontaktiere uns gerne.
 
 ### Möchtest du zum Design beitragen?
 

@@ -104,7 +104,7 @@ Für Netzwerke mit *ocelot.social* gibt es eine sogenannte Progressive Web App (
 - Android
 - iOS
 
-→ [Anleitung im Wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/de:FAQ#gibt-es-eine-app-f%C3%BCr-dieses-netzwerk)
+→ [Anleitung im WikiOcelot](/de/wiki/faq/#gibt-es-eine-app-fur-dieses-netzwerk)
 
 ## Spenden
 

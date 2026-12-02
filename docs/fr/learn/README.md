@@ -15,10 +15,10 @@ En tant qu’utilisateur, opérateur et développeur, tu peux trouver plus d’i
 
 <https://docs.ocelot.social/>
 
-### Guide d’utilisateur (en anglais)
+### Guide d’utilisateur
 
-<https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:User-Guide>
+[WikiOcelot : guide d’utilisation](/fr/wiki/user-guide/)
 
-### FAQ (Foire Aux Questions, en anglais)
+### FAQ (Foire Aux Questions)
 
-<https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ>
+[WikiOcelot : FAQ](/fr/wiki/faq/)

@@ -103,7 +103,7 @@ The user interface is available in:
 - Android
 - iOS
 
-→ [Instructions in the wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
+→ [Instructions in WikiOcelot](/en/wiki/faq/#is-there-a-mobile-app)
 
 ## Donate
 

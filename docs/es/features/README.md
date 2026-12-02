@@ -103,7 +103,7 @@ Las redes de *Ocelot.social* están disponibles como una Aplicación Web Progres
 - Android
 - iOS
 
-→ [Instrucciones en el wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#is-there-a-mobile-app)
+→ [Instrucciones en WikiOcelot](/es/wiki/faq/#¿hay-una-app-movil)
 
 ## Donar
 

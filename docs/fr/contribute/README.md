@@ -47,7 +47,7 @@ Si tu es membre d’un réseau, tu souhaites y rencontrer des personnes intéres
 Avec plus d’utilisateurs, ton réseau deviendra dynamique et diversifié.
 
 - parles du réseau à tes amis et à ta famille
-- invites-les à rejoindre le réseau (→ [Instructions dans le wiki, en anglais](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Invitations))
+- invites-les à rejoindre le réseau (→ [Instructions dans WikiOcelot](/fr/wiki/invitations/))
 - publies le lien vers le réseau sur ton site web, ton blog ou dans d’autres réseaux sociaux
 - fais un rapport sur le réseau devant un public
 
@@ -76,7 +76,7 @@ Qu’il s’agisse d’une association, d’un mouvement ou d’une institution,
 ### Améliorer le réseau
 
 - si tu as trouvé un bug dans le réseau, signales-le à nos développeurs :
-  - [instructions dans le wiki, en anglais](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
+  - [instructions dans WikiOcelot](/fr/wiki/faq/#comment-puis-je-signaler-un-bug)
   - [créer un problème dans le référentiel](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/new/choose)
 - si tu souhaites apporter de bonnes idées et des suggestions pour améliorer le logiciel, n’hésites pas à [nous contacter](/fr/contact/)
 
@@ -86,12 +86,12 @@ Nous recherchons des utilisateurs pour tester les nouvelles fonctions de la proc
 
 ### Tu aimes écrire ?
 
-- aides à rédiger le guide de l’utilisateur (→ [Guide dans le wiki, en anglais](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Wiki:Editor's-Guide))
+- aides à rédiger le guide de l’utilisateur (→ [WikiOcelot](/fr/wiki/))
 - aides à maintenir les canaux de communication du logiciel *ocelot.social* et de notre communauté de développeurs [busFaktor() e.V., en anglais](https://busfaktor.org/en/) et animes-les de diverses manières
 
 ### Tu parles une langue étrangère ?
 
-Le réseau est disponible en [plusieurs langues](/fr/features/#langues). Si tu souhaites contribuer à traduire, compléter ou améliorer l’interface utilisateur ou les [instructions d’utilisation du wiki (en anglais)](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Wiki:Editor's-Guide), contactes-nous s.t.p..
+Le réseau est disponible en [plusieurs langues](/fr/features/#langues). Si tu souhaites contribuer à traduire, compléter ou améliorer l’interface utilisateur ou le [guide d’utilisation dans WikiOcelot](/fr/wiki/), contactes-nous s.t.p..
 
 ### Tu souhaites contribuer à la conception ?
 

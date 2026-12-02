@@ -47,7 +47,7 @@ Si eres miembro de una red, querrás conocer a personas interesantes allí.
 Con más usuarios, tu red se volverá dinámica y diversa.
 
 - habla a tus amigos y familiares sobre la red
-- invítalos a la red (→ [instrucciones en el wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Invitations))
+- invítalos a la red (→ [instrucciones en WikiOcelot](/es/wiki/invitations/))
 - publica el enlace a la red en tu sitio web, blog o en otras redes sociales
 - informa sobre la red frente a una audiencia
 
@@ -76,7 +76,7 @@ Ya sea una asociación, movimiento o institución – *ocelot.social* puede ser 
 ### Mejora la red
 
 - si has encontrado un error en la red, repórtalo a nuestros desarrolladores:
-  - [Instrucciones en el wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:FAQ#how-can-i-report-a-bug)
+  - [Instrucciones en WikiOcelot](/es/wiki/faq/#¿como-puedo-reportar-un-error)
   - [Crea un problema en el repositorio](https://github.com/Ocelot-Social-Community/Ocelot-Social/issues/new/choose)
 - si deseas contribuir con buenas ideas y sugerencias para mejorar el software, por favor [contáctanos](/en/contact/)
 
@@ -86,12 +86,12 @@ Estamos buscando usuarios para probar las nuevas funciones de la próxima versi�
 
 ### ¿Te gusta escribir?
 
-- ayuda a escribir la guía del usuario (→ [Guía en el wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Wiki:Editor's-Guide)).
+- ayuda a escribir la guía del usuario (→ [WikiOcelot](/es/wiki/)).
 - ayuda a mantener los canales de comunicación del software *ocelot.social* y nuestra comunidad de desarrolladores [busFaktor() e.V.](https://busfaktor.org/en/) y anímalos de diversas maneras
 
 ### ¿Hablas un idioma extranjero?
 
-La red está disponible en [varios idiomas](/es/features/#idiomas). Si deseas ayudar a traducir, completar o mejorar la interfaz de usuario o las [instrucciones en el wiki](https://github.com/Ocelot-Social-Community/Ocelot-Social/wiki/en:Wiki:Editor's-Guide), por favor contáctanos.
+La red está disponible en [varios idiomas](/es/features/#idiomas). Si deseas ayudar a traducir, completar o mejorar la interfaz de usuario o la [guía de usuario en WikiOcelot](/es/wiki/), por favor contáctanos.
 
 ### ¿Te gustaría contribuir al diseño?
 
