@@ -3,7 +3,7 @@
     {{ bankAccount.holder }}<br/>
     IBAN{{ text.colon }}{{ bankAccount.iban }}<br/>
     BIC{{ text.colon }}{{ bankAccount.bic }}<br/>
-    {{ bankAccount.bank }}, {{ text.country }}
+    {{ bankAccount.bank }}, {{ bankAccount.bankFullName }}
   </p>
   <p>
     {{ text.location }}{{ text.colon }}{{ bankAccount.street }}, {{ bankAccount.zip }} {{ text.city }}, {{ text.country }}
@@ -17,10 +17,10 @@ import { useRouteLocale } from "vuepress/client"
 import { bankAccount } from "../crowdfunding.js"
 
 const TEXT = {
-  de: { location: 'Ort', city: 'Augsburg', country: 'Deutschland', colon: ': ' },
-  en: { location: 'Location', city: 'Augsburg', country: 'Germany', colon: ': ' },
-  es: { location: 'Ubicación', city: 'Augsburgo', country: 'Alemania', colon: ': ' },
-  fr: { location: 'Lieu', city: 'Augsbourg', country: 'Allemagne', colon: ' : ' },
+  de: { location: 'Ort', city: 'Königsbrunn', country: 'Deutschland', colon: ': ' },
+  en: { location: 'Location', city: 'Königsbrunn', country: 'Germany', colon: ': ' },
+  es: { location: 'Ubicación', city: 'Königsbrunn', country: 'Alemania', colon: ': ' },
+  fr: { location: 'Lieu', city: 'Königsbrunn', country: 'Allemagne', colon: ' : ' },
 }
 
 const routeLocale = useRouteLocale()

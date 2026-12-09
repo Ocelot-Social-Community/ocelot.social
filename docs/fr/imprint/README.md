@@ -11,8 +11,8 @@ description: Découvres ocelot.social, qui nous sommes et comment nous joindre. 
 
 busFaktor() e.V.  
 Wolfgang Huß, vice-président  
-Haferstr. 5c  
-86179 Augsbourg, Allemagne
+Wiedemannstraße 15 1/2  
+86343 Königsbrunn, Allemagne
 
 Courriel: <vorstand@busfaktor.org>  
 Téléphone: +49 173 622 60 91

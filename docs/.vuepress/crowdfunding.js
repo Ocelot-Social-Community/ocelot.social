@@ -12,8 +12,9 @@ export const bankAccount = {
   iban: 'DE39 1203 0000 1314 1177 95',
   bic: 'BYLADEM1001',
   bank: 'DKB',
-  street: 'Haferstr. 5c',
-  zip: '86179',
+  bankFullName: 'Deutsche Kreditbank',
+  street: 'Wiedemannstraße 15 1/2',
+  zip: '86343',
 }
 
 // Newest first. Dates in ISO 8601 (YYYY-MM-DD), amounts in €.
