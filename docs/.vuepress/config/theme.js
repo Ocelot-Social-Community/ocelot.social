@@ -109,8 +109,10 @@ export default hopeTheme({
         {
           text: 'Wissen',
           children: [
-            { text: 'Lernen', link: '/de/learn/' },
             { text: 'WikiOcelot', link: '/de/wiki/' },
+            { text: 'Benutzeranleitung (WikiOcelot)', link: '/de/wiki/user-guide/' },
+            { text: 'Benutzer-FAQ (WikiOcelot)', link: '/de/wiki/faq/' },
+            { text: 'Dokumentation für Entwickler (docs.ocelot.social)', link: 'https://docs.ocelot.social/' },
           ],
         },
         {
@@ -160,8 +162,10 @@ export default hopeTheme({
         {
           text: 'Resources',
           children: [
-            { text: 'Learn', link: '/en/learn/' },
             { text: 'WikiOcelot', link: '/en/wiki/' },
+            { text: 'User Guide (WikiOcelot)', link: '/en/wiki/user-guide/' },
+            { text: 'User FAQ (WikiOcelot)', link: '/en/wiki/faq/' },
+            { text: 'Documentation for Developers (docs.ocelot.social)', link: 'https://docs.ocelot.social/' },
           ],
         },
         {
@@ -211,8 +215,10 @@ export default hopeTheme({
         {
           text: 'Recursos',
           children: [
-            { text: 'Aprender', link: '/es/learn/' },
             { text: 'WikiOcelot', link: '/es/wiki/' },
+            { text: 'Guía del usuario (WikiOcelot)', link: '/es/wiki/user-guide/' },
+            { text: 'Preguntas frecuentes de usuarios (WikiOcelot)', link: '/es/wiki/faq/' },
+            { text: 'Documentación para desarrolladores (docs.ocelot.social)', link: 'https://docs.ocelot.social/' },
           ],
         },
         {
@@ -263,8 +269,10 @@ export default hopeTheme({
         {
           text: 'Ressources',
           children: [
-            { text: 'Apprendre', link: '/fr/learn/' },
             { text: 'WikiOcelot', link: '/fr/wiki/' },
+            { text: 'Guide d’utilisation (WikiOcelot)', link: '/fr/wiki/user-guide/' },
+            { text: 'FAQ des utilisateurs (WikiOcelot)', link: '/fr/wiki/faq/' },
+            { text: 'Documentation pour les développeurs (docs.ocelot.social)', link: 'https://docs.ocelot.social/' },
           ],
         },
         {
@@ -314,7 +322,13 @@ export default hopeTheme({
         const locales = ['/de/', '/es/', '/fr/']
         const pagePaths = new Set(app.pages.map((p) => p.path))
         const enPages = app.pages.filter((p) => p.path.startsWith(fallback)).map((p) => p.path)
-        const redirects = {}
+        // The former "Learn" page is gone; its content now lives in the "Knowledge" menu.
+        const redirects = {
+          '/de/learn/': '/de/wiki/',
+          '/en/learn/': '/en/wiki/',
+          '/es/learn/': '/es/wiki/',
+          '/fr/learn/': '/fr/wiki/',
+        }
 
         for (const locale of locales) {
           for (const enPath of enPages) {
