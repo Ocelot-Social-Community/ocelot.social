@@ -77,6 +77,64 @@ const crowdfundingPlugin = () => {
 }
 
 // ---------------------------------------------------------------------------
+// A hidden message for developers who view a page's source code, inserted
+// right after the opening <head> tag of every generated HTML file.
+// ---------------------------------------------------------------------------
+// Generated from docs/.vuepress/public/logo.svg: rendered, cropped to the
+// head and mapped to a brightness ramp (see PR description for the script).
+const SOURCE_AD_COMMENT = `<!--
+  -****-                        -**#*-
+ *#=--=*#-                    =#*=--=#*
+-%=-----=+#=                =#*=------#-
+#+--------=+#=            =#+=--------+#
+#+-----------***########+*#=----------+#
+-%+----------*++%+----+%*+#----------=#-
+ #*----------==%#------*%+==---------*%
+ #+----------=%#=-------*%=----------+%
+ -%=---------*#=---------##---------=#+
+  -#+--------*@+--------=%#--------+#=
+    #+-------=#%=-------#%=-------=%.
+    #+*+=-=+***+--------+***+=--+*+@
+    %%#%%*%#*%+%+------+%+%*#%*%%#%@:
+    *#=*+=%*+#+%*------+%+#+*%=+*=*%
+    :%=====*#%%*--------*%%#*=====%=
+     -#+====*%+----------=%*====+%+
+      .**=*#@%#=-*%####==##@#*=*#:
+        -##%*+++-=%@@@+-=+++%##=
+          :**===-=*#%*=-=+=*#-
+            -#*++*#*#%*+=*#=
+              =%*+****+*%*
+               :*######*-
+
+  ocelot.social is free, open source software.
+  Come build it with us:
+  https://ocelot.social/en/contribute/#help-develop-the-software
+-->
+`
+
+const sourceAdPlugin = () => {
+  const injectInto = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const fullPath = path.resolve(dir, entry.name)
+      if (entry.isDirectory()) {
+        injectInto(fullPath)
+      } else if (entry.name.endsWith('.html')) {
+        const html = fs.readFileSync(fullPath, 'utf-8')
+        if (!html.includes('<head>')) continue
+        fs.writeFileSync(fullPath, html.replace('<head>', `<head>\n${SOURCE_AD_COMMENT}`))
+      }
+    }
+  }
+
+  return {
+    name: 'source-ad',
+    onGenerated(app) {
+      injectInto(app.dir.dest())
+    },
+  }
+}
+
+// ---------------------------------------------------------------------------
 // Before VuePress starts: for EN articles missing in other locales, create
 // README.stub.md files with a permalink so VuePress treats them as pages.
 // These .stub.md files are gitignored.
@@ -198,5 +256,6 @@ export default defineUserConfig({
       },
     },
     crowdfundingPlugin(),
+    sourceAdPlugin(),
   ],
 })
