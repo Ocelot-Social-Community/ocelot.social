@@ -11,8 +11,8 @@ description: Get to know more about ocelot.social, including who we are and how 
 
 busFaktor() e.V.  
 Wolfgang Huß, 2nd Chairman  
-Haferstr. 5c  
-86179 Augsburg, Germany
+Wiedemannstraße 15 1/2  
+86343 Königsbrunn, Germany
 
 E-Mail: <vorstand@busfaktor.org>  
 Telefon: +49 173 622 60 91

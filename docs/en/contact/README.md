@@ -11,8 +11,8 @@ description: Have a question or feedback for ocelot.social, the free and open so
 
 busFaktor() e.V.  
 Wolfgang Huß, 2nd chairman  
-Haferstr. 5c  
-86179 Augsburg, Germany
+Wiedemannstraße 15 1/2  
+86343 Königsbrunn, Germany
 
 Phone: +49 173 622 60 91  
 Discord: <https://discord.gg/2b55aHVgpM>

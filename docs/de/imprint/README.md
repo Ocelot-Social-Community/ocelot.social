@@ -11,8 +11,8 @@ description: Erfahre mehr über ocelot.social, wer wir sind und wie du uns errei
 
 busFaktor() e.V.  
 Wolfgang Huß, 2. Vorsitzender  
-Haferstr. 5c  
-86179 Augsburg, Deutschland
+Wiedemannstraße 15 1/2  
+86343 Königsbrunn, Deutschland
 
 E-Mail: <vorstand@busfaktor.org>  
 Telefon: +49 173 622 60 91

@@ -11,8 +11,8 @@ description: ¿Tienes alguna pregunta o comentario sobre ocelot.social, el softw
 
 busFaktor() e.V.  
 Wolfgang Huß, 2º Presidente  
-Haferstr. 5c  
-86179 Augsburg, Alemania
+Wiedemannstraße 15 1/2  
+86343 Königsbrunn, Alemania
 
 Teléfono: +49 173 622 60 91  
 Discord: <https://discord.gg/2b55aHVgpM>
