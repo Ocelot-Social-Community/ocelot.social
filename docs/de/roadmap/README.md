@@ -39,7 +39,7 @@ Hier siehst du die wichtigsten geplanten Features und den aktuellen Fortschritt 
     { id: 17, title: 'Kachel-Optionen für Videoanrufe', description: 'Jede Kachel im Anruf lässt sich für dich vergrößern, verkleinern oder ausblenden; die eigene oder eine fremde Kamera lässt sich spiegeln.', status: 'done', issues: [11637] },
     { id: 9, title: 'Video-Chat professionalisieren', description: 'Weitere Moderationswerkzeuge und Komfortfunktionen für Videoanrufe, etwa Wortmeldungen, Reaktionen, ein Warteraum und das Sperren eines Anrufs.', status: 'in-progress', issues: [10840] },
     { id: 7, title: 'Beitrags-Sichtbarkeit & Entwürfe', description: 'Beiträge als Entwurf speichern und die Sichtbarkeit einzelner Beiträge steuern.', status: 'in-progress', issues: [2198, 4965], crowdfunding: 'public-content' },
-    { id: 3, title: 'Veranstaltungen verbessern', description: 'Erweiterte Veranstaltungsfunktionen wie Teilnehmerlisten, Kalenderintegration und Erinnerungen.', status: 'planned', issues: [] },
+    { id: 3, title: 'Veranstaltungen erweitern', description: 'Erweiterte Veranstaltungsfunktionen wie Teilnehmerlisten, Kalenderintegration und Erinnerungen.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Single Sign-On-Anbindung für Organisationen mit bestehender Benutzerverwaltung.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Push-Benachrichtigungen', description: 'Sofortige Benachrichtigungen auf dem Gerät bei neuen Beiträgen, Kommentaren oder Nachrichten.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Gruppenlöschung', description: 'Gruppen lassen sich vollständig löschen, inklusive aller Inhalte.', status: 'in-progress', issues: [5388] },

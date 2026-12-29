@@ -39,7 +39,7 @@ Here you can see the most important planned features and the current development
     { id: 17, title: 'Video Tile Options', description: 'Every tile in a call can be enlarged, shrunk, or hidden just for you; your own or someone else\u0027s camera can be mirrored.', status: 'done', issues: [11637] },
     { id: 9, title: 'Professionalize Video Calls', description: 'More moderation tools and convenience features for video calls, such as raising a hand, reactions, a waiting room, and locking a call.', status: 'in-progress', issues: [10840] },
     { id: 7, title: 'Post Visibility & Drafts', description: 'Save posts as drafts and control the visibility of individual posts.', status: 'in-progress', issues: [2198, 4965], crowdfunding: 'public-content' },
-    { id: 3, title: 'Improve Events', description: 'Enhanced event features such as attendee lists, calendar integration, and reminders.', status: 'planned', issues: [] },
+    { id: 3, title: 'Expand Events', description: 'Enhanced event features such as attendee lists, calendar integration, and reminders.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Single sign-on integration for organizations with existing user management.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Push Notifications', description: 'Instant notifications on your device for new posts, comments, or messages.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Group Deletion', description: 'Groups can be fully deleted, including all their content.', status: 'in-progress', issues: [5388] },
