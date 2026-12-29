@@ -43,36 +43,40 @@
         <div class="roadmap-content">
           <div class="roadmap-content-header">
             <strong class="roadmap-content-title">{{ item.title }}</strong>
-            <span class="roadmap-content-badge" :class="'roadmap-content-badge--' + item.status">
-              {{ statusLabel(item.status) }}<template v-if="crowdfundingSuffix(item)">, {{ crowdfundingSuffix(item) }}</template>
+            <span class="roadmap-content-pair">
+              <span class="roadmap-content-badge" :class="'roadmap-content-badge--' + item.status">
+                {{ badgeLabel(item) }}
+              </span>
+              <a
+                v-if="releaseLink(item)"
+                :href="releaseLink(item)"
+                class="roadmap-release-link"
+                :aria-label="labelToRelease"
+                :title="labelToRelease"
+              >
+                <svg class="roadmap-release-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+              </a>
             </span>
-            <a
-              v-if="crowdfundingLink(item)"
-              :href="crowdfundingLink(item)"
-              class="roadmap-crowdfunding-link"
-              :aria-label="labelToCrowdfunding"
-              :title="labelToCrowdfunding"
-            >
-              <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                <polyline points="15 3 21 3 21 9" />
-                <line x1="10" y1="14" x2="21" y2="3" />
-              </svg>
-            </a>
-            <a
-              v-if="releaseLink(item)"
-              :href="releaseLink(item)"
-              class="roadmap-release-link"
-              :aria-label="labelToRelease"
-              :title="labelToRelease"
-            >
-              <svg class="roadmap-release-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                <polyline points="14 2 14 8 20 8" />
-                <line x1="16" y1="13" x2="8" y2="13" />
-                <line x1="16" y1="17" x2="8" y2="17" />
-              </svg>
-            </a>
+            <span v-if="crowdfundingLink(item)" class="roadmap-content-pair">
+              <span class="roadmap-content-badge roadmap-content-badge--crowdfunding">{{ crowdfundingSuffix(item) }}</span>
+              <a
+                :href="crowdfundingLink(item)"
+                class="roadmap-crowdfunding-link"
+                :aria-label="labelToCrowdfunding"
+                :title="labelToCrowdfunding"
+              >
+                <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </span>
           </div>
           <p class="roadmap-content-description">{{ item.description }}</p>
           <div v-if="item.issues && item.issues.length" class="roadmap-content-issues">
@@ -145,6 +149,19 @@ const crowdfundingLink = (item) => {
 const releaseLink = (item) => {
   if (!item.release) return null
   return `/${locale}/news/${item.release}/`
+}
+
+const releaseDateFormatter = new Intl.DateTimeFormat(locale, { day: "numeric", month: "short", year: "numeric" })
+
+// The release slug starts with its post's publish date (YYYY-MM-DD-...).
+const releaseDate = (item) => {
+  if (!item.release) return null
+  return releaseDateFormatter.format(new Date(item.release.slice(0, 10)))
+}
+
+const badgeLabel = (item) => {
+  const date = releaseDate(item)
+  return date ? `${statusLabel(item.status)} · ${date}` : statusLabel(item.status)
 }
 
 const crowdfundingSuffix = (item) => {
@@ -413,6 +430,12 @@ const connectorStyle = (index) => {
   gap: 10px;
 }
 
+.roadmap-content-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 strong.roadmap-content-title {
   font-size: 1.15em;
   font-weight: 800;
@@ -431,6 +454,7 @@ strong.roadmap-content-title {
 .roadmap-content-badge--done        { background: #fef9c3; color: #854d0e; }
 .roadmap-content-badge--in-progress { background: #e0e7ff; color: #4338ca; }
 .roadmap-content-badge--planned     { background: #d1fae5; color: #065f46; }
+.roadmap-content-badge--crowdfunding { background: #d1fae5; color: #065f46; }
 
 .roadmap-crowdfunding-link {
   display: inline-flex;
