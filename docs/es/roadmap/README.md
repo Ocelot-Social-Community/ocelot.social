@@ -17,6 +17,7 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
   label-previously-completed="Ya completado …"
   label-more-planned="… y más planificado"
   label-in-crowdfunding="en el crowdfunding"
+  label-crowdfunding="crowdfunding"
   label-to-crowdfunding="A la campaña"
   label-funded-by-crowdfunding="financiado por crowdfunding"
   label-to-release="Notas de la versión"

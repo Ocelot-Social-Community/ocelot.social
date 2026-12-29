@@ -17,6 +17,7 @@ Here you can see the most important planned features and the current development
   label-previously-completed="Previously completed …"
   label-more-planned="… and more planned"
   label-in-crowdfunding="in the crowdfunding campaign"
+  label-crowdfunding="crowdfunding campaign"
   label-to-crowdfunding="To the campaign"
   label-funded-by-crowdfunding="funded by crowdfunding"
   label-to-release="Release notes"

@@ -17,6 +17,7 @@ Hier siehst du die wichtigsten geplanten Features und den aktuellen Fortschritt 
   label-previously-completed="Bereits umgesetzt …"
   label-more-planned="… und weitere geplant"
   label-in-crowdfunding="im Crowdfunding"
+  label-crowdfunding="Crowdfunding"
   label-to-crowdfunding="Zur Kampagne"
   label-funded-by-crowdfunding="per Crowdfunding finanziert"
   label-to-release="Release-Notizen"

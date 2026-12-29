@@ -17,6 +17,7 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
   label-previously-completed="Déjà réalisé …"
   label-more-planned="… et d'autres prévus"
   label-in-crowdfunding="dans le financement participatif"
+  label-crowdfunding="financement participatif"
   label-to-crowdfunding="Vers la campagne"
   label-funded-by-crowdfunding="financé par financement participatif"
   label-to-release="Notes de version"

@@ -109,6 +109,7 @@ import { ref, computed, onMounted } from "vue"
 import { useRouteLocale } from "vuepress/client"
 
 import crowdfundingData from "@temp/crowdfunding.campaigns.json" // written by the crowdfunding plugin in config.js
+import { campaignStatus, toIsoDate } from "../crowdfunding.js"
 
 const props = defineProps({
   items: { type: Array, required: true },
@@ -118,8 +119,12 @@ const props = defineProps({
   labelPreviouslyCompleted: { type: String, required: true },
   labelMorePlanned: { type: String, required: true },
   // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned/in-progress
-  // item with a `crowdfunding` id, regardless of that campaign's status today.
+  // item whose `crowdfunding` campaign is currently running.
   labelInCrowdfunding: { type: String, default: null },
+  // Same, but for a planned/in-progress item whose campaign has ended (or
+  // hasn't started yet) — the link stays, the wording just stops implying
+  // it's still ongoing.
+  labelCrowdfunding: { type: String, default: null },
   labelToCrowdfunding: { type: String, default: null },
   // Shown as a link to the news post for a `done` item with a `release` slug
   // (the folder name under docs/<locale>/news/), regardless of campaign status.
@@ -137,6 +142,12 @@ const props = defineProps({
 })
 
 const locale = useRouteLocale().value.replace(/\//g, "") || "de"
+
+// SSR renders the status as of build time; the client updates it to today.
+const today = ref(crowdfundingData.builtAt)
+onMounted(() => {
+  today.value = toIsoDate(new Date())
+})
 
 const crowdfundingLink = (item) => {
   if (!item.crowdfunding) return null
@@ -166,7 +177,9 @@ const badgeLabel = (item) => {
 
 const crowdfundingSuffix = (item) => {
   if (!crowdfundingLink(item)) return null
-  return item.status === "done" ? props.labelFundedByCrowdfunding : props.labelInCrowdfunding
+  if (item.status === "done") return props.labelFundedByCrowdfunding
+  const campaign = crowdfundingData.campaigns.find((c) => c.id === item.crowdfunding)
+  return campaignStatus(campaign, today.value) === "running" ? props.labelInCrowdfunding : props.labelCrowdfunding
 }
 
 const animated = ref(false)
