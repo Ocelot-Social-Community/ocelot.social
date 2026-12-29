@@ -43,9 +43,10 @@ Hier siehst du die wichtigsten geplanten Features und den aktuellen Fortschritt 
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Single Sign-On-Anbindung für Organisationen mit bestehender Benutzerverwaltung.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Push-Benachrichtigungen', description: 'Sofortige Benachrichtigungen auf dem Gerät bei neuen Beiträgen, Kommentaren oder Nachrichten.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Gruppenlöschung', description: 'Gruppen lassen sich vollständig löschen, inklusive aller Inhalte.', status: 'in-progress', issues: [5388] },
-    { id: 8, title: 'Vue 2 → Vue 3 Migration', description: 'Migration des Frontends auf Vue 3 für bessere Performance und Zukunftssicherheit.', status: 'in-progress', issues: [6384] },
+    { id: 8, title: 'Vue 2 → Vue 3 Migration', description: 'Migration des Frontends auf Vue 3 für bessere Performance und Zukunftssicherheit.', status: 'in-progress', issues: [6384, 6682, 6683, 6685, 6951, 6684, 6686] },
     { id: 18, title: 'Apprise für erweiterte Benachrichtigungen', description: 'Beiträge und Benachrichtigungen lassen sich über Apprise auch an externe Plattformen wie Telegram oder WhatsApp weiterleiten.', status: 'planned', issues: [6541] },
     { id: 19, title: 'Vernetzung von Ocelot-Netzwerken', description: 'Ocelot-Netzwerke lassen sich über ActivityPub untereinander und mit anderen Plattformen verbinden.', status: 'planned', issues: [6852] },
+    { id: 20, title: 'Beitragstypen für Angebot und Nachfrage', description: 'Neue Beitragsarten, um Angebote und Gesuche in einer Gruppe oder im Netzwerk zu veröffentlichen.', status: 'planned', issues: [11740] },
   ]"
 />
 <!-- markdownlint-enable MD033 -->
