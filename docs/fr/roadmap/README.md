@@ -44,6 +44,8 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
     { id: 5, title: 'Notifications push', description: 'Notifications instantanées sur l\u0027appareil pour les nouvelles publications, commentaires ou messages.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Suppression de groupes', description: 'Les groupes peuvent être entièrement supprimés, y compris tout leur contenu.', status: 'in-progress', issues: [5388] },
     { id: 8, title: 'Migration Vue 2 → Vue 3', description: 'Migration du frontend vers Vue 3 pour de meilleures performances et une pérennité assurée.', status: 'in-progress', issues: [6384] },
+    { id: 18, title: 'Apprise pour des notifications avancées', description: 'Les publications et notifications peuvent être transmises via Apprise vers des plateformes externes comme Telegram ou WhatsApp.', status: 'planned', issues: [6541] },
+    { id: 19, title: 'Fédération entre réseaux Ocelot', description: 'Les réseaux Ocelot peuvent se connecter entre eux et avec d\u0027autres plateformes via ActivityPub.', status: 'planned', issues: [6852] },
   ]"
 />
 <!-- markdownlint-enable MD033 -->

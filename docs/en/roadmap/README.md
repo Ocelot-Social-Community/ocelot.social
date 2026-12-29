@@ -44,6 +44,8 @@ Here you can see the most important planned features and the current development
     { id: 5, title: 'Push Notifications', description: 'Instant notifications on your device for new posts, comments, or messages.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Group Deletion', description: 'Groups can be fully deleted, including all their content.', status: 'in-progress', issues: [5388] },
     { id: 8, title: 'Vue 2 → Vue 3 Migration', description: 'Migration of the frontend to Vue 3 for better performance and future-proofing.', status: 'in-progress', issues: [6384] },
+    { id: 18, title: 'Apprise for Extended Notifications', description: 'Posts and notifications can be forwarded via Apprise to external platforms such as Telegram or WhatsApp.', status: 'planned', issues: [6541] },
+    { id: 19, title: 'Federation Between Ocelot Networks', description: 'Ocelot networks can connect with each other and with other platforms via ActivityPub.', status: 'planned', issues: [6852] },
   ]"
 />
 <!-- markdownlint-enable MD033 -->

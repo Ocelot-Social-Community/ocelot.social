@@ -44,6 +44,8 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
     { id: 5, title: 'Notificaciones push', description: 'Notificaciones instantáneas en el dispositivo para nuevas publicaciones, comentarios o mensajes.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Eliminación de grupos', description: 'Los grupos se pueden eliminar por completo, incluyendo todo su contenido.', status: 'in-progress', issues: [5388] },
     { id: 8, title: 'Migración de Vue 2 → Vue 3', description: 'Migración del frontend a Vue 3 para un mejor rendimiento y preparación para el futuro.', status: 'in-progress', issues: [6384] },
+    { id: 18, title: 'Apprise para notificaciones avanzadas', description: 'Las publicaciones y notificaciones se pueden reenviar mediante Apprise a plataformas externas como Telegram o WhatsApp.', status: 'planned', issues: [6541] },
+    { id: 19, title: 'Federación entre redes Ocelot', description: 'Las redes Ocelot se pueden conectar entre sí y con otras plataformas mediante ActivityPub.', status: 'planned', issues: [6852] },
   ]"
 />
 <!-- markdownlint-enable MD033 -->
