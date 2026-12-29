@@ -409,7 +409,7 @@ const connectorStyle = (index) => {
 .roadmap-content-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 10px;
 }
 
@@ -435,7 +435,7 @@ strong.roadmap-content-title {
 .roadmap-crowdfunding-link {
   display: inline-flex;
   align-items: center;
-  color: #065f46;
+  color: #059669;
   transition: transform 0.2s ease;
 }
 
@@ -451,7 +451,7 @@ strong.roadmap-content-title {
 .roadmap-release-link {
   display: inline-flex;
   align-items: center;
-  color: var(--vp-c-text-2, #475569);
+  color: #6366f1;
   transition: transform 0.2s ease;
 }
 
