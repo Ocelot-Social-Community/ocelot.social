@@ -35,7 +35,7 @@ Here you can see the most important planned features and the current development
     { id: 15, title: 'Chat Drafts', description: 'Every chat keeps the draft message you started until you send it.', status: 'done', issues: [] },
     { id: 9, title: 'Professionalize Video Calls', description: 'More moderation tools and convenience features for video calls, such as raising a hand, reactions, a waiting room, and locking a call.', status: 'in-progress', issues: [10840] },
     { id: 7, title: 'Post Visibility & Drafts', description: 'Save posts as drafts and control the visibility of individual posts.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
-    { id: 3, title: 'Improve Events', description: 'Enhanced event features such as attendee lists, calendar integration, and reminders.', status: 'planned', issues: [] },
+    { id: 3, title: 'Expand Events', description: 'Enhanced event features such as attendee lists, calendar integration, and reminders.', status: 'planned', issues: [] },
     { id: 4, title: 'SSO / LDAP / SAML', description: 'Single sign-on integration for organizations with existing user management.', status: 'planned', issues: [3200] },
     { id: 5, title: 'Push Notifications', description: 'Instant notifications on your device for new posts, comments, or messages.', status: 'planned', issues: [4327] },
     { id: 6, title: 'Group Management (Deletion, Moderation)', description: 'Advanced management features for groups, including deletion and moderation tools.', status: 'planned', issues: [5388, 7702] },
