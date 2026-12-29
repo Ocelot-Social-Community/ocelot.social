@@ -43,22 +43,40 @@
         <div class="roadmap-content">
           <div class="roadmap-content-header">
             <strong class="roadmap-content-title">{{ item.title }}</strong>
-            <span class="roadmap-content-badge" :class="'roadmap-content-badge--' + item.status">
-              {{ statusLabel(item.status) }}<template v-if="crowdfundingSuffix(item)">, {{ crowdfundingSuffix(item) }}</template>
+            <span class="roadmap-content-pair">
+              <span class="roadmap-content-badge" :class="'roadmap-content-badge--' + item.status">
+                {{ badgeLabel(item) }}
+              </span>
+              <a
+                v-if="releaseLink(item)"
+                :href="releaseLink(item)"
+                class="roadmap-release-link"
+                :aria-label="labelToRelease"
+                :title="labelToRelease"
+              >
+                <svg class="roadmap-release-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+              </a>
             </span>
-            <a
-              v-if="crowdfundingLink(item)"
-              :href="crowdfundingLink(item)"
-              class="roadmap-crowdfunding-link"
-              :aria-label="labelToCrowdfunding"
-              :title="labelToCrowdfunding"
-            >
-              <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                <polyline points="15 3 21 3 21 9" />
-                <line x1="10" y1="14" x2="21" y2="3" />
-              </svg>
-            </a>
+            <span v-if="crowdfundingLink(item)" class="roadmap-content-pair">
+              <span class="roadmap-content-badge roadmap-content-badge--crowdfunding">{{ crowdfundingSuffix(item) }}</span>
+              <a
+                :href="crowdfundingLink(item)"
+                class="roadmap-crowdfunding-link"
+                :aria-label="labelToCrowdfunding"
+                :title="labelToCrowdfunding"
+              >
+                <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </span>
           </div>
           <p class="roadmap-content-description">{{ item.description }}</p>
           <div v-if="item.issues && item.issues.length" class="roadmap-content-issues">
@@ -100,10 +118,17 @@ const props = defineProps({
   labelPlanned: { type: String, required: true },
   labelPreviouslyCompleted: { type: String, required: true },
   labelMorePlanned: { type: String, required: true },
-  // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned item whose
-  // `crowdfunding` id (a campaign id from crowdfunding.js) is currently running.
+  // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned/in-progress
+  // item whose `crowdfunding` campaign is currently running.
   labelInCrowdfunding: { type: String, default: null },
+  // Same, but for a planned/in-progress item whose campaign has ended (or
+  // hasn't started yet) — the link stays, the wording just stops implying
+  // it's still ongoing.
+  labelCrowdfunding: { type: String, default: null },
   labelToCrowdfunding: { type: String, default: null },
+  // Shown as a link to the news post for a `done` item with a `release` slug
+  // (the folder name under docs/<locale>/news/), regardless of campaign status.
+  labelToRelease: { type: String, default: null },
   // How many "done" / "planned" items to show before collapsing the rest into
   // the expandable "previously completed" / "more planned" row.
   visibleDone: { type: Number, default: 1 },
@@ -128,18 +153,33 @@ const crowdfundingLink = (item) => {
   if (!item.crowdfunding) return null
   const campaign = crowdfundingData.campaigns.find((c) => c.id === item.crowdfunding)
   if (!campaign) return null
-  if (item.status === "done") {
-    const local = campaign.locales[locale] || campaign.locales.en
-    return local?.path ?? null
-  }
-  if (campaignStatus(campaign, today.value) !== "running") return null
   const local = campaign.locales[locale] || campaign.locales.en
   return local?.path ?? null
 }
 
+const releaseLink = (item) => {
+  if (!item.release) return null
+  return `/${locale}/news/${item.release}/`
+}
+
+const releaseDateFormatter = new Intl.DateTimeFormat(locale, { day: "numeric", month: "short", year: "numeric" })
+
+// The release slug starts with its post's publish date (YYYY-MM-DD-...).
+const releaseDate = (item) => {
+  if (!item.release) return null
+  return releaseDateFormatter.format(new Date(item.release.slice(0, 10)))
+}
+
+const badgeLabel = (item) => {
+  const date = releaseDate(item)
+  return date ? `${statusLabel(item.status)} · ${date}` : statusLabel(item.status)
+}
+
 const crowdfundingSuffix = (item) => {
   if (!crowdfundingLink(item)) return null
-  return item.status === "done" ? props.labelFundedByCrowdfunding : props.labelInCrowdfunding
+  if (item.status === "done") return props.labelFundedByCrowdfunding
+  const campaign = crowdfundingData.campaigns.find((c) => c.id === item.crowdfunding)
+  return campaignStatus(campaign, today.value) === "running" ? props.labelInCrowdfunding : props.labelCrowdfunding
 }
 
 const animated = ref(false)
@@ -175,7 +215,7 @@ const hasMorePlanned = computed(() => visibleFutureCount.value < allPlanned.valu
 
 const items = computed(() => {
   const done = allDone.value.slice(-visiblePastCount.value)
-  const inProgress = allInProgress.value.slice(0, 1)
+  const inProgress = allInProgress.value
   return [...done, ...inProgress, ...allPlanned.value.slice(0, visibleFutureCount.value)]
 })
 
@@ -399,8 +439,14 @@ const connectorStyle = (index) => {
 .roadmap-content-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 10px;
+}
+
+.roadmap-content-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
 
 strong.roadmap-content-title {
@@ -421,22 +467,38 @@ strong.roadmap-content-title {
 .roadmap-content-badge--done        { background: #fef9c3; color: #854d0e; }
 .roadmap-content-badge--in-progress { background: #e0e7ff; color: #4338ca; }
 .roadmap-content-badge--planned     { background: #d1fae5; color: #065f46; }
+.roadmap-content-badge--crowdfunding { background: #d1fae5; color: #065f46; }
 
 .roadmap-crowdfunding-link {
   display: inline-flex;
   align-items: center;
-  color: #065f46;
-  opacity: 0.8;
-  transition: opacity 0.2s ease;
+  color: #059669;
+  transition: transform 0.2s ease;
 }
 
 .roadmap-crowdfunding-link:hover {
-  opacity: 1;
+  transform: scale(1.15);
 }
 
 .roadmap-crowdfunding-icon {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
+}
+
+.roadmap-release-link {
+  display: inline-flex;
+  align-items: center;
+  color: #6366f1;
+  transition: transform 0.2s ease;
+}
+
+.roadmap-release-link:hover {
+  transform: scale(1.15);
+}
+
+.roadmap-release-icon {
+  width: 18px;
+  height: 18px;
 }
 
 .roadmap-content-description {
