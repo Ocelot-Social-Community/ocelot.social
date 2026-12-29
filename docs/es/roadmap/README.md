@@ -19,20 +19,21 @@ Aquí puedes ver las funcionalidades más importantes planificadas y el progreso
   label-in-crowdfunding="en el crowdfunding"
   label-to-crowdfunding="A la campaña"
   label-funded-by-crowdfunding="financiado por crowdfunding"
+  label-to-release="Notas de la versión"
   :visible-done="4"
   :visible-planned="4"
   :done-step="4"
   :planned-step="4"
   :items="[
     { id: 0, title: 'Notificaciones mejoradas', description: 'Más tipos de notificaciones y funciones mejoradas para una mejor experiencia de usuario.', status: 'done', issues: [] },
-    { id: 1, title: 'Publicaciones fijadas en grupos', description: 'Las publicaciones importantes se pueden fijar en la parte superior de los grupos para que permanezcan visibles.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups' },
-    { id: 2, title: 'Chat de grupo', description: 'Salas de chat para grupos para que los miembros puedan comunicarse en tiempo real.', status: 'done', issues: [], crowdfunding: 'chat-for-groups' },
-    { id: 10, title: 'Roles y permisos', description: 'Un sistema de roles y permisos para toda la red, para que las comunidades controlen con precisión quién puede usar cada función.', status: 'done', issues: [] },
-    { id: 11, title: 'Sistema de marca', description: 'Marcas propias como paquetes, con las que los administradores ajustan el logo, los colores, los textos y más de su red.', status: 'done', issues: [] },
-    { id: 12, title: 'Roles y permisos de grupo', description: 'Cada grupo obtiene sus propios roles con permisos detallados a partir de plantillas de la red: quién puede encontrar, leer, unirse o publicar en un grupo.', status: 'done', issues: [] },
-    { id: 13, title: 'Lista de participantes en videollamadas', description: 'Una lista de las personas en la llamada, con moderación: mostrar a alguien en grande, abrir su perfil, silenciarlo o ceder la moderación.', status: 'done', issues: [] },
-    { id: 14, title: 'Chat de la llamada', description: 'Cada videollamada tiene su propia sala de chat, independiente del chat de grupo.', status: 'done', issues: [] },
-    { id: 15, title: 'Borradores de chat', description: 'Cada chat conserva el mensaje que empezaste pero aún no has enviado.', status: 'done', issues: [] },
+    { id: 1, title: 'Publicaciones fijadas en grupos', description: 'Las publicaciones importantes se pueden fijar en la parte superior de los grupos para que permanezcan visibles.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups', release: '2026-02-15-release-3-14-1-pi' },
+    { id: 2, title: 'Chat de grupo', description: 'Salas de chat para grupos para que los miembros puedan comunicarse en tiempo real.', status: 'done', issues: [], crowdfunding: 'chat-for-groups', release: '2026-05-06-release-3-16-chatty-cat' },
+    { id: 10, title: 'Roles y permisos', description: 'Un sistema de roles y permisos para toda la red, para que las comunidades controlen con precisión quién puede usar cada función.', status: 'done', issues: [], release: '2026-06-26-release-3-17-live-cat' },
+    { id: 11, title: 'Sistema de marca', description: 'Marcas propias como paquetes, con las que los administradores ajustan el logo, los colores, los textos y más de su red.', status: 'done', issues: [], release: '2026-08-03-release-3-18-0' },
+    { id: 12, title: 'Roles y permisos de grupo', description: 'Cada grupo obtiene sus propios roles con permisos detallados a partir de plantillas de la red: quién puede encontrar, leer, unirse o publicar en un grupo.', status: 'done', issues: [], release: '2026-10-13-release-3-21' },
+    { id: 13, title: 'Lista de participantes en videollamadas', description: 'Una lista de las personas en la llamada, con moderación: mostrar a alguien en grande, abrir su perfil, silenciarlo o ceder la moderación.', status: 'done', issues: [], release: '2026-11-27-release-3-22' },
+    { id: 14, title: 'Chat de la llamada', description: 'Cada videollamada tiene su propia sala de chat, independiente del chat de grupo.', status: 'done', issues: [], release: '2026-11-27-release-3-22' },
+    { id: 15, title: 'Borradores de chat', description: 'Cada chat conserva el mensaje que empezaste pero aún no has enviado.', status: 'done', issues: [], release: '2026-11-27-release-3-22' },
     { id: 9, title: 'Profesionalizar las videollamadas', description: 'Más herramientas de moderación y funciones de comodidad para las videollamadas, como pedir la palabra, reacciones, una sala de espera y bloquear una llamada.', status: 'in-progress', issues: [10840] },
     { id: 7, title: 'Visibilidad de publicaciones y borradores', description: 'Guardar publicaciones como borradores y controlar la visibilidad de publicaciones individuales.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
     { id: 3, title: 'Mejorar eventos', description: 'Funciones avanzadas de eventos como listas de asistentes, integración de calendario y recordatorios.', status: 'planned', issues: [] },

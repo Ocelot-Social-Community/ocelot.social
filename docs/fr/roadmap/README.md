@@ -19,20 +19,21 @@ Découvrez les fonctionnalités les plus importantes prévues et la progression 
   label-in-crowdfunding="dans le financement participatif"
   label-to-crowdfunding="Vers la campagne"
   label-funded-by-crowdfunding="financé par financement participatif"
+  label-to-release="Notes de version"
   :visible-done="4"
   :visible-planned="4"
   :done-step="4"
   :planned-step="4"
   :items="[
     { id: 0, title: 'Notifications améliorées', description: 'Plus de types de notifications et des fonctionnalités améliorées pour une meilleure expérience utilisateur.', status: 'done', issues: [] },
-    { id: 1, title: 'Publications épinglées dans les groupes', description: 'Les publications importantes peuvent être épinglées en haut des groupes pour rester visibles.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups' },
-    { id: 2, title: 'Chat de groupe', description: 'Salons de discussion pour les groupes afin que les membres puissent communiquer en temps réel.', status: 'done', issues: [], crowdfunding: 'chat-for-groups' },
-    { id: 10, title: 'Rôles et permissions', description: 'Un système de rôles et de permissions pour tout le réseau, permettant aux communautés de contrôler finement qui peut utiliser quelles fonctionnalités.', status: 'done', issues: [] },
-    { id: 11, title: 'Système de marque', description: 'Des marques personnalisées sous forme de paquets, permettant aux administrateurs d\u0027adapter le logo, les couleurs, les textes et plus encore de leur réseau.', status: 'done', issues: [] },
-    { id: 12, title: 'Rôles et droits de groupe', description: 'Chaque groupe obtient ses propres rôles avec des droits précis, configurés à partir de modèles du réseau : qui peut trouver, lire, rejoindre ou publier dans un groupe.', status: 'done', issues: [] },
-    { id: 13, title: 'Liste des participants aux appels vidéo', description: 'Une liste des personnes dans l\u0027appel, avec modération : afficher quelqu\u0027un en grand, ouvrir son profil, le mettre en sourdine ou céder la modération.', status: 'done', issues: [] },
-    { id: 14, title: 'Chat de l\u0027appel', description: 'Chaque appel vidéo a son propre salon de discussion, indépendant du chat de groupe.', status: 'done', issues: [] },
-    { id: 15, title: 'Brouillons de chat', description: 'Chaque chat conserve le message que tu as commencé sans l\u0027envoyer.', status: 'done', issues: [] },
+    { id: 1, title: 'Publications épinglées dans les groupes', description: 'Les publications importantes peuvent être épinglées en haut des groupes pour rester visibles.', status: 'done', issues: [6233], crowdfunding: 'pinned-posts-in-groups', release: '2026-02-15-release-3-14-1-pi' },
+    { id: 2, title: 'Chat de groupe', description: 'Salons de discussion pour les groupes afin que les membres puissent communiquer en temps réel.', status: 'done', issues: [], crowdfunding: 'chat-for-groups', release: '2026-05-06-release-3-16-chatty-cat' },
+    { id: 10, title: 'Rôles et permissions', description: 'Un système de rôles et de permissions pour tout le réseau, permettant aux communautés de contrôler finement qui peut utiliser quelles fonctionnalités.', status: 'done', issues: [], release: '2026-06-26-release-3-17-live-cat' },
+    { id: 11, title: 'Système de marque', description: 'Des marques personnalisées sous forme de paquets, permettant aux administrateurs d\u0027adapter le logo, les couleurs, les textes et plus encore de leur réseau.', status: 'done', issues: [], release: '2026-08-03-release-3-18-0' },
+    { id: 12, title: 'Rôles et droits de groupe', description: 'Chaque groupe obtient ses propres rôles avec des droits précis, configurés à partir de modèles du réseau : qui peut trouver, lire, rejoindre ou publier dans un groupe.', status: 'done', issues: [], release: '2026-10-13-release-3-21' },
+    { id: 13, title: 'Liste des participants aux appels vidéo', description: 'Une liste des personnes dans l\u0027appel, avec modération : afficher quelqu\u0027un en grand, ouvrir son profil, le mettre en sourdine ou céder la modération.', status: 'done', issues: [], release: '2026-11-27-release-3-22' },
+    { id: 14, title: 'Chat de l\u0027appel', description: 'Chaque appel vidéo a son propre salon de discussion, indépendant du chat de groupe.', status: 'done', issues: [], release: '2026-11-27-release-3-22' },
+    { id: 15, title: 'Brouillons de chat', description: 'Chaque chat conserve le message que tu as commencé sans l\u0027envoyer.', status: 'done', issues: [], release: '2026-11-27-release-3-22' },
     { id: 9, title: 'Professionnaliser les appels vidéo', description: 'Plus d\u0027outils de modération et de fonctionnalités de confort pour les appels vidéo, comme lever la main, les réactions, une salle d\u0027attente et le verrouillage d\u0027un appel.', status: 'in-progress', issues: [10840] },
     { id: 7, title: 'Visibilité des publications et brouillons', description: 'Enregistrer des publications comme brouillons et contrôler la visibilité des publications individuelles.', status: 'planned', issues: [2198, 4965], crowdfunding: 'public-content' },
     { id: 3, title: 'Améliorer les événements', description: 'Fonctionnalités avancées pour les événements : listes de participants, intégration de calendrier et rappels.', status: 'planned', issues: [] },

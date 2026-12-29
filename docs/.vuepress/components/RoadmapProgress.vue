@@ -59,6 +59,20 @@
                 <line x1="10" y1="14" x2="21" y2="3" />
               </svg>
             </a>
+            <a
+              v-if="releaseLink(item)"
+              :href="releaseLink(item)"
+              class="roadmap-release-link"
+              :aria-label="labelToRelease"
+              :title="labelToRelease"
+            >
+              <svg class="roadmap-release-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </a>
           </div>
           <p class="roadmap-content-description">{{ item.description }}</p>
           <div v-if="item.issues && item.issues.length" class="roadmap-content-issues">
@@ -103,6 +117,9 @@ const props = defineProps({
   // item with a `crowdfunding` id, regardless of that campaign's status today.
   labelInCrowdfunding: { type: String, default: null },
   labelToCrowdfunding: { type: String, default: null },
+  // Shown as a link to the news post for a `done` item with a `release` slug
+  // (the folder name under docs/<locale>/news/), regardless of campaign status.
+  labelToRelease: { type: String, default: null },
   // How many "done" / "planned" items to show before collapsing the rest into
   // the expandable "previously completed" / "more planned" row.
   visibleDone: { type: Number, default: 1 },
@@ -123,6 +140,11 @@ const crowdfundingLink = (item) => {
   if (!campaign) return null
   const local = campaign.locales[locale] || campaign.locales.en
   return local?.path ?? null
+}
+
+const releaseLink = (item) => {
+  if (!item.release) return null
+  return `/${locale}/news/${item.release}/`
 }
 
 const crowdfundingSuffix = (item) => {
@@ -423,6 +445,23 @@ strong.roadmap-content-title {
 }
 
 .roadmap-crowdfunding-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.roadmap-release-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--vp-c-text-2, #475569);
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.roadmap-release-link:hover {
+  opacity: 1;
+}
+
+.roadmap-release-icon {
   width: 14px;
   height: 14px;
 }
