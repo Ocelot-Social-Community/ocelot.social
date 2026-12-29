@@ -215,7 +215,7 @@ const hasMorePlanned = computed(() => visibleFutureCount.value < allPlanned.valu
 
 const items = computed(() => {
   const done = allDone.value.slice(-visiblePastCount.value)
-  const inProgress = allInProgress.value.slice(0, 1)
+  const inProgress = allInProgress.value
   return [...done, ...inProgress, ...allPlanned.value.slice(0, visibleFutureCount.value)]
 })
 
