@@ -91,7 +91,6 @@ import { ref, computed, onMounted } from "vue"
 import { useRouteLocale } from "vuepress/client"
 
 import crowdfundingData from "@temp/crowdfunding.campaigns.json" // written by the crowdfunding plugin in config.js
-import { campaignStatus, toIsoDate } from "../crowdfunding.js"
 
 const props = defineProps({
   items: { type: Array, required: true },
@@ -100,8 +99,8 @@ const props = defineProps({
   labelPlanned: { type: String, required: true },
   labelPreviouslyCompleted: { type: String, required: true },
   labelMorePlanned: { type: String, required: true },
-  // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned item whose
-  // `crowdfunding` id (a campaign id from crowdfunding.js) is currently running.
+  // Shown as "<labelPlanned>, <labelInCrowdfunding>" for a planned/in-progress
+  // item with a `crowdfunding` id, regardless of that campaign's status today.
   labelInCrowdfunding: { type: String, default: null },
   labelToCrowdfunding: { type: String, default: null },
   // How many "done" / "planned" items to show before collapsing the rest into
@@ -118,21 +117,10 @@ const props = defineProps({
 
 const locale = useRouteLocale().value.replace(/\//g, "") || "de"
 
-// SSR renders the status as of build time; the client updates it to today.
-const today = ref(crowdfundingData.builtAt)
-onMounted(() => {
-  today.value = toIsoDate(new Date())
-})
-
 const crowdfundingLink = (item) => {
   if (!item.crowdfunding) return null
   const campaign = crowdfundingData.campaigns.find((c) => c.id === item.crowdfunding)
   if (!campaign) return null
-  if (item.status === "done") {
-    const local = campaign.locales[locale] || campaign.locales.en
-    return local?.path ?? null
-  }
-  if (campaignStatus(campaign, today.value) !== "running") return null
   const local = campaign.locales[locale] || campaign.locales.en
   return local?.path ?? null
 }
