@@ -53,7 +53,7 @@
               :aria-label="labelToCrowdfunding"
               :title="labelToCrowdfunding"
             >
-              <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg class="roadmap-crowdfunding-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                 <polyline points="15 3 21 3 21 9" />
                 <line x1="10" y1="14" x2="21" y2="3" />
@@ -66,7 +66,7 @@
               :aria-label="labelToRelease"
               :title="labelToRelease"
             >
-              <svg class="roadmap-release-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg class="roadmap-release-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                 <polyline points="14 2 14 8 20 8" />
                 <line x1="16" y1="13" x2="8" y2="13" />
@@ -436,34 +436,32 @@ strong.roadmap-content-title {
   display: inline-flex;
   align-items: center;
   color: #065f46;
-  opacity: 0.8;
-  transition: opacity 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .roadmap-crowdfunding-link:hover {
-  opacity: 1;
+  transform: scale(1.15);
 }
 
 .roadmap-crowdfunding-icon {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
 }
 
 .roadmap-release-link {
   display: inline-flex;
   align-items: center;
   color: var(--vp-c-text-2, #475569);
-  opacity: 0.8;
-  transition: opacity 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .roadmap-release-link:hover {
-  opacity: 1;
+  transform: scale(1.15);
 }
 
 .roadmap-release-icon {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
 }
 
 .roadmap-content-description {
